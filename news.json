@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-29T07:26:21.852Z",
+ "updated": "2026-11-29T20:30:16.190Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "CISA News": 0,
   "Embrace The Red": 231,
+  "EU AI Act Newsletter": "failed: HTTP 403",
+  "OWASP GenAI Security Project": 10,
   "NIST News": 6,
   "Simon Willison": 18,
   "Schneier on Security": 3,
+  "CISA News": 0,
   "Microsoft Security Blog": 4,
-  "BleepingComputer": 1,
   "The Hacker News": 12,
+  "BleepingComputer": 0,
   "Google Security Blog": 7,
   "Dark Reading": 25
  },
@@ -56,13 +56,6 @@
    "date": "2026-11-27T00:26:17.000Z",
    "source": "Simon Willison",
    "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette"
-  },
-  {
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "date": "2026-11-26T21:06:22.000Z",
-   "source": "BleepingComputer",
-   "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]"
   },
   {
    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
