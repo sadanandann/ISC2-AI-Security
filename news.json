@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-28T20:00:36.090Z",
+ "updated": "2026-11-29T07:26:21.852Z",
  "status": {
+  "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
+  "CISA News": 0,
   "Embrace The Red": 231,
   "NIST News": 6,
-  "OWASP GenAI Security Project": 10,
   "Simon Willison": 18,
   "Schneier on Security": 3,
-  "BleepingComputer": 1,
-  "CISA News": 0,
   "Microsoft Security Blog": 4,
-  "Google Security Blog": 7,
+  "BleepingComputer": 1,
   "The Hacker News": 12,
+  "Google Security Blog": 7,
   "Dark Reading": 25
  },
  "items": [
@@ -100,6 +100,13 @@
    "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable."
   },
   {
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "date": "2026-11-25T14:06:06.000Z",
+   "source": "Dark Reading",
+   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks."
+  },
+  {
    "title": "Tracking Incidents of Hacking Using AI Tools",
    "link": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
    "date": "2026-11-25T12:07:21.000Z",
@@ -119,6 +126,13 @@
    "date": "2026-11-25T06:50:19.000Z",
    "source": "The Hacker News",
    "summary": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyN"
+  },
+  {
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "date": "2026-11-24T23:30:19.000Z",
+   "source": "Dark Reading",
+   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research."
   },
   {
    "title": "Three LLM inflection points in twelve months",
@@ -441,20 +455,6 @@
    "date": "2026-11-12T11:00:00.000Z",
    "source": "Dark Reading",
    "summary": "When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes."
-  },
-  {
-   "title": "Chinese AI Project Scouts Spies in Taiwan Chip Industry",
-   "link": "https://www.darkreading.com/threat-intelligence/chinese-ai-project-scouts-spies-taiwan-chip-industry",
-   "date": "2026-11-12T01:00:00.000Z",
-   "source": "Dark Reading",
-   "summary": "The CCP built a Big Data system to scrape reams of information and learn about individuals abroad, to potentially target and exploit them. Think Alice Huang Lite."
-  },
-  {
-   "title": "Japan Pushes Emergency Funding for Cybersecurity as AI-Assisted Breaches Rise",
-   "link": "https://www.darkreading.com/cybersecurity-operations/japan-emergency-funding-cybersecurity-ai-assisted-breaches",
-   "date": "2026-11-12T00:00:00.000Z",
-   "source": "Dark Reading",
-   "summary": "The package adds public-private cyber responders, an AI-focused team run by the economic ministry, and more leeway to use the government's new active cyber-defense powers."
   },
   {
    "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
