@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-29T20:30:16.190Z",
+ "updated": "2026-11-30T08:20:59.537Z",
  "status": {
-  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "OWASP GenAI Security Project": 10,
+  "Embrace The Red": 231,
   "NIST News": 6,
-  "Simon Willison": 18,
-  "Schneier on Security": 3,
+  "OWASP GenAI Security Project": 10,
   "CISA News": 0,
   "Microsoft Security Blog": 4,
-  "The Hacker News": 12,
+  "Schneier on Security": 3,
   "BleepingComputer": 0,
+  "Simon Willison": 16,
+  "The Hacker News": 11,
   "Google Security Blog": 7,
   "Dark Reading": 25
  },
@@ -261,13 +261,6 @@
    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage."
   },
   {
-   "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-   "link": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-   "date": "2026-11-20T16:58:16.000Z",
-   "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat"
-  },
-  {
    "title": "Quoting Levent Alpöge",
    "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
    "date": "2026-11-20T16:30:48.000Z",
@@ -336,20 +329,6 @@
    "date": "2026-11-18T16:54:52.000Z",
    "source": "Dark Reading",
    "summary": "Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems."
-  },
-  {
-   "title": "External sandboxes for coding agents",
-   "link": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-   "date": "2026-11-17T22:52:29.000Z",
-   "source": "Simon Willison",
-   "summary": "External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine."
-  },
-  {
-   "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-   "link": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-   "date": "2026-11-17T22:38:52.000Z",
-   "source": "Simon Willison",
-   "summary": "GPT‑6.2 Astra and GPT‑6.2 Sol OpenAI: We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work. They're available in the API as gpt-6.2-astra and gpt-6.2-sol . I shipped LLM 0.38 with supp"
   },
   {
    "title": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
@@ -462,13 +441,6 @@
    "date": "2026-10-08T12:07:42.000Z",
    "source": "OWASP GenAI Security Project",
    "summary": "Coverage period: July 1, 2026 through September 30, 2026 Overview This roundup consolidates selected major AI-related security incidents and exploit disclosures reported during the coverage period. It aligns each entry to the OWASP Top 10 for LLM Applications 2026 and the OWASP T"
-  },
-  {
-   "title": "From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)",
-   "link": "https://embracethered.com/blog/posts/2026/from-select-to-sysadmin-sql-copilot-bluehat-asia/",
-   "date": "2026-09-30T21:00:40.000Z",
-   "source": "Embrace The Red",
-   "summary": "Two weeks back I presented at BlueHat Asia 2026 about my research on Microsoft&rsquo;s Copilot in SSMS, the SQL Server Management Studio. This post is a write up about the talk, which covered CVE-2026-65669 , a SQL Server Elevation of Privilege Vulnerability rated critical by Mic"
   }
  ]
 }
