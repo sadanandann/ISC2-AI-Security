@@ -1,20 +1,167 @@
 {
- "updated": "2026-12-01T02:00:33.551Z",
+ "updated": "2026-12-02T02:26:19.792Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "Embrace The Red": 231,
-  "Simon Willison": 17,
+  "Simon Willison": 12,
   "NIST News": 6,
-  "Schneier on Security": 4,
   "CISA News": 0,
-  "BleepingComputer": 2,
-  "The Hacker News": 11,
   "Microsoft Security Blog": 4,
+  "The Hacker News": 15,
+  "Schneier on Security": 5,
+  "BleepingComputer": 8,
   "Google Security Blog": 7,
   "Dark Reading": 27
  },
  "items": [
+  {
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "date": "2026-12-01T22:34:57.000Z",
+   "source": "Microsoft Security Blog",
+   "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog ."
+  },
+  {
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "date": "2026-12-01T21:59:05.000Z",
+   "source": "BleepingComputer",
+   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]"
+  },
+  {
+   "title": "ty 1.0",
+   "link": "https://simonwillison.net/2026/Dec/1/ty/",
+   "date": "2026-12-01T21:53:09.000Z",
+   "source": "Simon Willison",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted "
+  },
+  {
+   "title": "Canada Spots AI Threats to Government Networks",
+   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "date": "2026-12-01T21:33:10.000Z",
+   "source": "Dark Reading",
+   "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries."
+  },
+  {
+   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "date": "2026-12-01T21:09:18.000Z",
+   "source": "Dark Reading",
+   "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers."
+  },
+  {
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "date": "2026-12-01T20:35:25.000Z",
+   "source": "BleepingComputer",
+   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]"
+  },
+  {
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "date": "2026-12-01T19:59:41.000Z",
+   "source": "BleepingComputer",
+   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]"
+  },
+  {
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "date": "2026-12-01T18:07:57.000Z",
+   "source": "BleepingComputer",
+   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]"
+  },
+  {
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "date": "2026-12-01T17:50:15.000Z",
+   "source": "BleepingComputer",
+   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]"
+  },
+  {
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "date": "2026-12-01T16:31:45.000Z",
+   "source": "The Hacker News",
+   "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who c"
+  },
+  {
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "date": "2026-12-01T16:10:33.000Z",
+   "source": "BleepingComputer",
+   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]"
+  },
+  {
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "date": "2026-12-01T15:40:23.000Z",
+   "source": "The Hacker News",
+   "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send "
+  },
+  {
+   "title": "Why the Service Desk Must Rethink Identity Verification",
+   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "date": "2026-12-01T15:01:11.000Z",
+   "source": "BleepingComputer",
+   "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation att"
+  },
+  {
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "date": "2026-12-01T12:36:27.000Z",
+   "source": "The Hacker News",
+   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company"
+  },
+  {
+   "title": "A Three-Point Plan for AI Regulation",
+   "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+   "date": "2026-12-01T12:02:04.000Z",
+   "source": "Schneier on Security",
+   "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a compell"
+  },
+  {
+   "title": "CISA warns of hackers using AI tools to target federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "date": "2026-12-01T10:47:28.000Z",
+   "source": "BleepingComputer",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]"
+  },
+  {
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "date": "2026-12-01T10:23:27.000Z",
+   "source": "The Hacker News",
+   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got "
+  },
+  {
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "date": "2026-12-01T06:26:48.000Z",
+   "source": "The Hacker News",
+   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took"
+  },
+  {
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "date": "2026-12-01T05:27:31.000Z",
+   "source": "The Hacker News",
+   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep yo"
+  },
+  {
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "date": "2026-12-01T02:29:47.000Z",
+   "source": "The Hacker News",
+   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data s"
+  },
+  {
+   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+   "date": "2026-11-30T23:02:20.000Z",
+   "source": "Dark Reading",
+   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test."
+  },
   {
    "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
    "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
@@ -34,7 +181,7 @@
    "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
    "date": "2026-11-30T19:36:32.000Z",
    "source": "Dark Reading",
-   "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations."
+   "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations."
   },
   {
    "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
@@ -63,20 +210,6 @@
    "date": "2026-11-30T15:48:50.000Z",
    "source": "Dark Reading",
    "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
-  },
-  {
-   "title": "AI agents can cut security corners—and you wouldn’t even notice",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-   "date": "2026-11-30T15:01:11.000Z",
-   "source": "BleepingComputer",
-   "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. ["
-  },
-  {
-   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "date": "2026-11-30T12:39:54.000Z",
-   "source": "BleepingComputer",
-   "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]"
   },
   {
    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
@@ -226,20 +359,6 @@
    "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption."
   },
   {
-   "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-   "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-   "date": "2026-11-24T06:02:57.000Z",
-   "source": "The Hacker News",
-   "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It lets agents write dynamic eBPF controls to shield systems from exploits, giving d"
-  },
-  {
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-   "date": "2026-11-24T06:02:45.000Z",
-   "source": "The Hacker News",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE"
-  },
-  {
    "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
    "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
    "date": "2026-11-23T23:40:49.000Z",
@@ -252,6 +371,13 @@
    "date": "2026-11-23T21:21:42.000Z",
    "source": "Dark Reading",
    "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents."
+  },
+  {
+   "title": "llm-glm 0.1",
+   "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+   "date": "2026-11-23T20:19:15.000Z",
+   "source": "Simon Willison",
+   "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms"
   },
   {
    "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
@@ -268,13 +394,6 @@
    "summary": "This essay originally appeared in Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made"
   },
   {
-   "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-   "link": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-   "date": "2026-11-23T08:24:15.000Z",
-   "source": "The Hacker News",
-   "summary": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned activity has resulted in unau"
-  },
-  {
    "title": "datasette-charts 0.1a0",
    "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
    "date": "2026-11-23T00:37:20.000Z",
@@ -289,25 +408,11 @@
    "summary": "Tool: Select Styling Specimens I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all"
   },
   {
-   "title": "Muru",
-   "link": "https://simonwillison.net/2026/Nov/21/muru/",
-   "date": "2026-11-21T23:56:28.000Z",
-   "source": "Simon Willison",
-   "summary": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps bo"
-  },
-  {
    "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
    "link": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
    "date": "2026-11-21T01:31:23.000Z",
    "source": "Dark Reading",
    "summary": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice."
-  },
-  {
-   "title": "Quoting Ravi Vakil",
-   "link": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-   "date": "2026-11-20T19:21:49.000Z",
-   "source": "Simon Willison",
-   "summary": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good. It is all human, with no AI. The hope was to bring Aless"
   },
   {
    "title": "In Security, Words Matter as Much as Tools — Maybe More",
@@ -324,32 +429,11 @@
    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage."
   },
   {
-   "title": "Quoting Levent Alpöge",
-   "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-   "date": "2026-11-20T16:30:48.000Z",
-   "source": "Simon Willison",
-   "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also "
-  },
-  {
    "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
    "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
    "date": "2026-11-20T13:51:30.000Z",
    "source": "Dark Reading",
    "summary": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems."
-  },
-  {
-   "title": "llm-gemini 0.38.1",
-   "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-   "date": "2026-11-20T03:01:57.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release. The "
-  },
-  {
-   "title": "Token fraud is here and it’s BAD (YouTube)",
-   "link": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-   "date": "2026-11-20T02:49:57.000Z",
-   "source": "Simon Willison",
-   "summary": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see al"
   },
   {
    "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
@@ -359,25 +443,11 @@
    "summary": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions."
   },
   {
-   "title": "PostgreSQL 19 Released",
-   "link": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-   "date": "2026-11-19T20:43:57.000Z",
-   "source": "Simon Willison",
-   "summary": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release "
-  },
-  {
    "title": "Navigating Vulnerability Hysteria in the AI Era",
    "link": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
    "date": "2026-11-19T19:46:44.000Z",
    "source": "Dark Reading",
    "summary": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue."
-  },
-  {
-   "title": "llm-gemini 0.38",
-   "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-   "date": "2026-11-18T23:59:20.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the "
   },
   {
    "title": "Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool",
@@ -441,34 +511,6 @@
    "date": "2026-11-16T19:10:03.000Z",
    "source": "Dark Reading",
    "summary": "Malware can lurk inside just 0.00001% of a neural network. How, then, can any user tell it's there?"
-  },
-  {
-   "title": "China-Nexus Actors Breach 10 Organizations in AI-Driven Attacks",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks",
-   "date": "2026-11-16T16:36:55.000Z",
-   "source": "Dark Reading",
-   "summary": "Attackers used Cairn once again in autonomous attacks that targeted advanced manufacturing and defense sectors, as well as civil and human rights organizations."
-  },
-  {
-   "title": "As Test Takers Turn to AI, Exam Security Plays Catch-Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/test-takers-ai-exam-security-catch-up",
-   "date": "2026-11-13T22:27:00.000Z",
-   "source": "Dark Reading",
-   "summary": "It's hard to detect whether someone is using artificial intelligence to cheat on IT certification exams, but new tools and processes are emerging to boost trust."
-  },
-  {
-   "title": "ArcticRAT Cybercrime Gang Profiles Victim Finances With AI",
-   "link": "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
-   "date": "2026-11-13T20:20:27.000Z",
-   "source": "Dark Reading",
-   "summary": "The Android malware has expanded from focusing on cryptocurrency theft to full device control, and the attackers have added advanced analysis of stolen information."
-  },
-  {
-   "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/",
-   "date": "2026-11-12T17:00:00.000Z",
-   "source": "Microsoft Security Blog",
-   "summary": "Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities. The post Trained to betray: How post-training supply chain attacks hijack coding agents appeared first on"
   },
   {
    "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
