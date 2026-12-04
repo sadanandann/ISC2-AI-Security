@@ -1,20 +1,83 @@
 {
- "updated": "2026-12-03T07:17:39.547Z",
+ "updated": "2026-12-04T07:55:22.814Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "Simon Willison": 11,
-  "Schneier on Security": 5,
+  "OWASP GenAI Security Project": 10,
+  "Simon Willison": 10,
+  "CISA News": 0,
+  "Embrace The Red": 231,
   "NIST News": 5,
   "Microsoft Security Blog": 4,
-  "BleepingComputer": 7,
-  "The Hacker News": 17,
-  "CISA News": 0,
+  "Schneier on Security": 4,
+  "BleepingComputer": 4,
   "Google Security Blog": 7,
-  "Dark Reading": 27
+  "The Hacker News": 19,
+  "Dark Reading": 25
  },
  "items": [
+  {
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "date": "2026-12-04T01:08:48.000Z",
+   "source": "BleepingComputer",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
+  },
+  {
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "date": "2026-12-03T21:39:06.000Z",
+   "source": "BleepingComputer",
+   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]"
+  },
+  {
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "date": "2026-12-03T17:45:35.000Z",
+   "source": "The Hacker News",
+   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. O"
+  },
+  {
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "date": "2026-12-03T17:04:49.000Z",
+   "source": "The Hacker News",
+   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one "
+  },
+  {
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "date": "2026-12-03T13:30:00.000Z",
+   "source": "BleepingComputer",
+   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]"
+  },
+  {
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "date": "2026-12-03T12:34:55.000Z",
+   "source": "The Hacker News",
+   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new "
+  },
+  {
+   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+   "date": "2026-12-03T09:00:00.000Z",
+   "source": "Dark Reading",
+   "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms."
+  },
+  {
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "date": "2026-12-03T08:56:46.000Z",
+   "source": "The Hacker News",
+   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service cr"
+  },
+  {
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "date": "2026-12-03T07:03:36.000Z",
+   "source": "The Hacker News",
+   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of s"
+  },
   {
    "title": "Quoting Matthew Prince",
    "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
@@ -37,28 +100,14 @@
    "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]"
   },
   {
-   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
    "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
    "date": "2026-12-02T20:53:15.000Z",
    "source": "Dark Reading",
    "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch."
   },
   {
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "date": "2026-12-02T19:30:57.000Z",
-   "source": "BleepingComputer",
-   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]"
-  },
-  {
-   "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "date": "2026-12-02T17:18:56.000Z",
-   "source": "BleepingComputer",
-   "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability."
-  },
-  {
-   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
    "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "date": "2026-12-02T14:46:10.000Z",
    "source": "Dark Reading",
@@ -86,13 +135,6 @@
    "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog ."
   },
   {
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "date": "2026-12-01T21:59:05.000Z",
-   "source": "BleepingComputer",
-   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]"
-  },
-  {
    "title": "ty 1.0",
    "link": "https://simonwillison.net/2026/Dec/1/ty/",
    "date": "2026-12-01T21:53:09.000Z",
@@ -112,27 +154,6 @@
    "date": "2026-12-01T21:09:18.000Z",
    "source": "Dark Reading",
    "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers."
-  },
-  {
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "date": "2026-12-01T20:35:25.000Z",
-   "source": "BleepingComputer",
-   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]"
-  },
-  {
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "date": "2026-12-01T19:59:41.000Z",
-   "source": "BleepingComputer",
-   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]"
-  },
-  {
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "date": "2026-12-01T18:07:57.000Z",
-   "source": "BleepingComputer",
-   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]"
   },
   {
    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
@@ -310,13 +331,6 @@
    "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette"
   },
   {
-   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "date": "2026-11-26T19:39:57.000Z",
-   "source": "The Hacker News",
-   "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works "
-  },
-  {
    "title": "Quoting Jack Despain Zhou",
    "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
    "date": "2026-11-26T15:09:31.000Z",
@@ -359,20 +373,6 @@
    "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using."
   },
   {
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "date": "2026-11-25T10:43:07.000Z",
-   "source": "The Hacker News",
-   "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was"
-  },
-  {
-   "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-   "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-   "date": "2026-11-25T06:50:19.000Z",
-   "source": "The Hacker News",
-   "summary": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyN"
-  },
-  {
    "title": "What Chasing the Holy Grail of Hacking Was Like",
    "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
    "date": "2026-11-24T23:30:19.000Z",
@@ -408,25 +408,11 @@
    "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents."
   },
   {
-   "title": "llm-glm 0.1",
-   "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-   "date": "2026-11-23T20:19:15.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms"
-  },
-  {
    "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
    "date": "2026-11-23T16:17:21.000Z",
    "source": "Dark Reading",
    "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app."
-  },
-  {
-   "title": "Humans Have Rights. Machines Do Not.",
-   "link": "https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html",
-   "date": "2026-11-23T12:00:54.000Z",
-   "source": "Schneier on Security",
-   "summary": "This essay originally appeared in Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made"
   },
   {
    "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
@@ -476,27 +462,6 @@
    "date": "2026-11-18T20:45:49.000Z",
    "source": "Dark Reading",
    "summary": "New agentic AI solution leverages APIs to collect compliance evidence from systems and applies it to over 30 frameworks with no duplicate work."
-  },
-  {
-   "title": "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
-   "date": "2026-11-18T16:54:52.000Z",
-   "source": "Dark Reading",
-   "summary": "Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems."
-  },
-  {
-   "title": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
-   "link": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat",
-   "date": "2026-11-17T20:58:13.000Z",
-   "source": "Dark Reading",
-   "summary": "The commercial kit uses attacker-supplied AI models to personalize lures, evade spam filters, and scale campaigns to tens of thousands of targets."
-  },
-  {
-   "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-   "link": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "date": "2026-11-17T18:38:37.000Z",
-   "source": "Dark Reading",
-   "summary": "A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials."
   },
   {
    "title": "Security for the agentic era, powered by Microsoft Perception",
