@@ -1,26 +1,75 @@
 {
- "updated": "2026-12-04T07:55:22.814Z",
+ "updated": "2026-12-04T20:49:45.109Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "OWASP GenAI Security Project": 10,
-  "Simon Willison": 10,
-  "CISA News": 0,
   "Embrace The Red": 231,
-  "NIST News": 5,
-  "Microsoft Security Blog": 4,
+  "OWASP GenAI Security Project": 10,
+  "CISA News": 0,
+  "Simon Willison": 10,
+  "BleepingComputer": 3,
   "Schneier on Security": 4,
-  "BleepingComputer": 4,
+  "EU AI Act Newsletter": 20,
+  "Microsoft Security Blog": 4,
+  "NIST News": 5,
+  "Dark Reading": 27,
   "Google Security Blog": 7,
-  "The Hacker News": 19,
-  "Dark Reading": 25
+  "The Hacker News": 19
  },
  "items": [
+  {
+   "title": "November sponsors-only newsletter",
+   "link": "https://simonwillison.net/2026/Dec/4/november/",
+   "date": "2026-12-04T18:48:52.000Z",
+   "source": "Simon Willison",
+   "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext"
+  },
+  {
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "date": "2026-12-04T15:00:10.000Z",
+   "source": "BleepingComputer",
+   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execut"
+  },
+  {
+   "title": "Who's Responsible for the AI Agents Running in Your Network?",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "date": "2026-12-04T15:00:00.000Z",
+   "source": "Dark Reading",
+   "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy."
+  },
+  {
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "date": "2026-12-04T14:14:58.000Z",
+   "source": "Dark Reading",
+   "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear."
+  },
+  {
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "date": "2026-12-04T11:36:14.000Z",
+   "source": "The Hacker News",
+   "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these"
+  },
+  {
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "date": "2026-12-04T11:01:47.000Z",
+   "source": "The Hacker News",
+   "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. Th"
+  },
   {
    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
    "date": "2026-12-04T01:08:48.000Z",
    "source": "BleepingComputer",
    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
+  },
+  {
+   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+   "date": "2026-12-03T21:47:22.000Z",
+   "source": "Dark Reading",
+   "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises."
   },
   {
    "title": "American Bar Association battles AI-powered cyberattack",
@@ -42,13 +91,6 @@
    "date": "2026-12-03T17:04:49.000Z",
    "source": "The Hacker News",
    "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one "
-  },
-  {
-   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-   "date": "2026-12-03T13:30:00.000Z",
-   "source": "BleepingComputer",
-   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]"
   },
   {
    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
@@ -91,13 +133,6 @@
    "date": "2026-12-02T21:57:23.000Z",
    "source": "Dark Reading",
    "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games."
-  },
-  {
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "date": "2026-12-02T21:06:22.000Z",
-   "source": "BleepingComputer",
-   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]"
   },
   {
    "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
@@ -310,20 +345,6 @@
    "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
   },
   {
-   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-   "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-   "date": "2026-11-27T10:32:18.000Z",
-   "source": "The Hacker News",
-   "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment"
-  },
-  {
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "date": "2026-11-27T06:04:20.000Z",
-   "source": "The Hacker News",
-   "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two o"
-  },
-  {
    "title": "datasette-mcp 0.4",
    "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
    "date": "2026-11-27T00:26:17.000Z",
@@ -394,11 +415,11 @@
    "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption."
   },
   {
-   "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-   "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "date": "2026-11-23T23:40:49.000Z",
-   "source": "Simon Willison",
-   "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. "
+   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
+   "date": "2026-11-24T07:44:37.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
   },
   {
    "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
@@ -457,13 +478,6 @@
    "summary": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue."
   },
   {
-   "title": "Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool",
-   "link": "https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool",
-   "date": "2026-11-18T20:45:49.000Z",
-   "source": "Dark Reading",
-   "summary": "New agentic AI solution leverages APIs to collect compliance evidence from systems and applies it to over 30 frameworks with no duplicate work."
-  },
-  {
    "title": "Security for the agentic era, powered by Microsoft Perception",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
    "date": "2026-11-17T18:14:00.000Z",
@@ -478,6 +492,34 @@
    "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft "
   },
   {
+   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
+   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
+   "date": "2026-11-17T07:47:40.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
+   "date": "2026-11-10T07:58:06.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
+  },
+  {
+   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
+   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
+   "date": "2026-11-03T07:31:14.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #113: A Special Meeting on Loss of Control",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-113-a-special",
+   "date": "2026-10-20T05:29:31.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Scientific Panel briefs Virkkunen on recent incidents, the AI Office investigates OpenAI and Anthropic, and the first harmonised AI Act standard is published."
+  },
+  {
    "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
    "link": "https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/",
    "date": "2026-10-13T22:00:40.000Z",
@@ -490,6 +532,13 @@
    "date": "2026-10-08T12:07:42.000Z",
    "source": "OWASP GenAI Security Project",
    "summary": "Coverage period: July 1, 2026 through September 30, 2026 Overview This roundup consolidates selected major AI-related security incidents and exploit disclosures reported during the coverage period. It aligns each entry to the OWASP Top 10 for LLM Applications 2026 and the OWASP T"
+  },
+  {
+   "title": "The EU AI Act Newsletter #112: Global Ambitions, Domestic Doubts",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-112-global",
+   "date": "2026-10-06T05:34:16.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Commission backs an international AI safety monitoring body but faces criticism at home over the pace and resourcing of AI Act enforcement."
   }
  ]
 }
