@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-04T20:49:45.109Z",
+ "updated": "2026-12-05T07:44:37.455Z",
  "status": {
-  "Embrace The Red": 231,
   "OWASP GenAI Security Project": 10,
-  "CISA News": 0,
-  "Simon Willison": 10,
-  "BleepingComputer": 3,
-  "Schneier on Security": 4,
-  "EU AI Act Newsletter": 20,
-  "Microsoft Security Blog": 4,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "NIST News": 5,
+  "Embrace The Red": 231,
+  "Simon Willison": 10,
+  "Schneier on Security": 3,
+  "CISA News": 0,
+  "Microsoft Security Blog": 4,
+  "BleepingComputer": 3,
   "Dark Reading": 27,
-  "Google Security Blog": 7,
-  "The Hacker News": 19
+  "The Hacker News": 19,
+  "Google Security Blog": 7
  },
  "items": [
   {
@@ -387,13 +387,6 @@
    "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks."
   },
   {
-   "title": "Tracking Incidents of Hacking Using AI Tools",
-   "link": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-   "date": "2026-11-25T12:07:21.000Z",
-   "source": "Schneier on Security",
-   "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using."
-  },
-  {
    "title": "What Chasing the Holy Grail of Hacking Was Like",
    "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
    "date": "2026-11-24T23:30:19.000Z",
@@ -413,13 +406,6 @@
    "date": "2026-11-24T15:46:46.000Z",
    "source": "Dark Reading",
    "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption."
-  },
-  {
-   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
-   "date": "2026-11-24T07:44:37.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
   },
   {
    "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
@@ -492,34 +478,6 @@
    "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft "
   },
   {
-   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
-   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
-   "date": "2026-11-17T07:47:40.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
-  },
-  {
-   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
-   "date": "2026-11-10T07:58:06.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
-  },
-  {
-   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
-   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
-   "date": "2026-11-03T07:31:14.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
-  },
-  {
-   "title": "The EU AI Act Newsletter #113: A Special Meeting on Loss of Control",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-113-a-special",
-   "date": "2026-10-20T05:29:31.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Scientific Panel briefs Virkkunen on recent incidents, the AI Office investigates OpenAI and Anthropic, and the first harmonised AI Act standard is published."
-  },
-  {
    "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
    "link": "https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/",
    "date": "2026-10-13T22:00:40.000Z",
@@ -532,13 +490,6 @@
    "date": "2026-10-08T12:07:42.000Z",
    "source": "OWASP GenAI Security Project",
    "summary": "Coverage period: July 1, 2026 through September 30, 2026 Overview This roundup consolidates selected major AI-related security incidents and exploit disclosures reported during the coverage period. It aligns each entry to the OWASP Top 10 for LLM Applications 2026 and the OWASP T"
-  },
-  {
-   "title": "The EU AI Act Newsletter #112: Global Ambitions, Domestic Doubts",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-112-global",
-   "date": "2026-10-06T05:34:16.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Commission backs an international AI safety monitoring body but faces criticism at home over the pace and resourcing of AI Act enforcement."
   }
  ]
 }
