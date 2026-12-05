@@ -1,26 +1,75 @@
 {
- "updated": "2026-12-05T07:44:37.455Z",
+ "updated": "2026-12-05T20:28:44.324Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "NIST News": 5,
   "Embrace The Red": 231,
-  "Simon Willison": 10,
-  "Schneier on Security": 3,
   "CISA News": 0,
-  "Microsoft Security Blog": 4,
+  "OWASP GenAI Security Project": 10,
+  "NIST News": 5,
+  "EU AI Act Newsletter": 20,
+  "Simon Willison": 11,
+  "Schneier on Security": 3,
   "BleepingComputer": 3,
-  "Dark Reading": 27,
-  "The Hacker News": 19,
+  "The Hacker News": 20,
+  "Microsoft Security Blog": 4,
+  "Dark Reading": 28,
   "Google Security Blog": 7
  },
  "items": [
+  {
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "date": "2026-12-05T19:29:11.000Z",
+   "source": "BleepingComputer",
+   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
+  },
+  {
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "date": "2026-12-05T18:13:53.000Z",
+   "source": "Simon Willison",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s"
+  },
+  {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "date": "2026-12-05T18:12:30.000Z",
+   "source": "The Hacker News",
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet reli"
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "date": "2026-12-05T17:28:53.000Z",
+   "source": "The Hacker News",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least Octo"
+  },
+  {
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "date": "2026-12-05T11:16:48.000Z",
+   "source": "The Hacker News",
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more soph"
+  },
+  {
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "date": "2026-12-04T18:59:17.000Z",
+   "source": "Dark Reading",
+   "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same."
+  },
   {
    "title": "November sponsors-only newsletter",
    "link": "https://simonwillison.net/2026/Dec/4/november/",
    "date": "2026-12-04T18:48:52.000Z",
    "source": "Simon Willison",
    "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext"
+  },
+  {
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "date": "2026-12-04T18:15:04.000Z",
+   "source": "Dark Reading",
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic."
   },
   {
    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -70,13 +119,6 @@
    "date": "2026-12-03T21:47:22.000Z",
    "source": "Dark Reading",
    "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises."
-  },
-  {
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "date": "2026-12-03T21:39:06.000Z",
-   "source": "BleepingComputer",
-   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]"
   },
   {
    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
@@ -303,25 +345,11 @@
    "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
   },
   {
-   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "date": "2026-11-30T12:04:14.000Z",
-   "source": "The Hacker News",
-   "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and "
-  },
-  {
    "title": "Reclaiming AI for the Public Good",
    "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
    "date": "2026-11-30T12:03:29.000Z",
    "source": "Schneier on Security",
    "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it ne"
-  },
-  {
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "date": "2026-11-30T08:51:11.000Z",
-   "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK afte"
   },
   {
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -408,6 +436,13 @@
    "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption."
   },
   {
+   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
+   "date": "2026-11-24T07:44:37.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
+  },
+  {
    "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
    "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
    "date": "2026-11-23T21:21:42.000Z",
@@ -457,13 +492,6 @@
    "summary": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions."
   },
   {
-   "title": "Navigating Vulnerability Hysteria in the AI Era",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
-   "date": "2026-11-19T19:46:44.000Z",
-   "source": "Dark Reading",
-   "summary": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue."
-  },
-  {
    "title": "Security for the agentic era, powered by Microsoft Perception",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
    "date": "2026-11-17T18:14:00.000Z",
@@ -476,6 +504,34 @@
    "date": "2026-11-17T15:00:00.000Z",
    "source": "Microsoft Security Blog",
    "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft "
+  },
+  {
+   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
+   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
+   "date": "2026-11-17T07:47:40.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
+   "date": "2026-11-10T07:58:06.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
+  },
+  {
+   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
+   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
+   "date": "2026-11-03T07:31:14.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #113: A Special Meeting on Loss of Control",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-113-a-special",
+   "date": "2026-10-20T05:29:31.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Scientific Panel briefs Virkkunen on recent incidents, the AI Office investigates OpenAI and Anthropic, and the first harmonised AI Act standard is published."
   },
   {
    "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
