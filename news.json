@@ -1,20 +1,41 @@
 {
- "updated": "2026-12-06T20:29:57.674Z",
+ "updated": "2026-12-07T08:07:50.716Z",
  "status": {
-  "EU AI Act Newsletter": 20,
+  "EU AI Act Newsletter": "failed: HTTP 403",
+  "Embrace The Red": 231,
   "CISA News": 0,
   "Simon Willison": 12,
-  "Schneier on Security": 3,
-  "NIST News": 5,
   "OWASP GenAI Security Project": 10,
-  "BleepingComputer": 3,
-  "Embrace The Red": 231,
   "Microsoft Security Blog": 4,
-  "Google Security Blog": 7,
+  "Schneier on Security": 3,
+  "BleepingComputer": 4,
+  "NIST News": 5,
+  "The Hacker News": 21,
   "Dark Reading": 28,
-  "The Hacker News": 20
+  "Google Security Blog": 7
  },
  "items": [
+  {
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "date": "2026-12-07T05:42:14.000Z",
+   "source": "The Hacker News",
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a cas"
+  },
+  {
+   "title": "LLM UI Smells & How to Avoid Them",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "date": "2026-12-07T05:33:18.000Z",
+   "source": "Simon Willison",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that c"
+  },
+  {
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "date": "2026-12-06T21:27:55.000Z",
+   "source": "BleepingComputer",
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]"
+  },
   {
    "title": "FBI urges automated defenses against AI-powered cyberattacks",
    "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
@@ -401,13 +422,6 @@
    "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostens"
   },
   {
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "date": "2026-11-26T05:08:46.000Z",
-   "source": "Simon Willison",
-   "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if"
-  },
-  {
    "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
    "date": "2026-11-25T18:09:06.000Z",
@@ -441,13 +455,6 @@
    "date": "2026-11-24T15:46:46.000Z",
    "source": "Dark Reading",
    "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption."
-  },
-  {
-   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
-   "date": "2026-11-24T07:44:37.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
   },
   {
    "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
@@ -511,34 +518,6 @@
    "date": "2026-11-17T15:00:00.000Z",
    "source": "Microsoft Security Blog",
    "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft "
-  },
-  {
-   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
-   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
-   "date": "2026-11-17T07:47:40.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
-  },
-  {
-   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
-   "date": "2026-11-10T07:58:06.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
-  },
-  {
-   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
-   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
-   "date": "2026-11-03T07:31:14.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
-  },
-  {
-   "title": "The EU AI Act Newsletter #113: A Special Meeting on Loss of Control",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-113-a-special",
-   "date": "2026-10-20T05:29:31.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Scientific Panel briefs Virkkunen on recent incidents, the AI Office investigates OpenAI and Anthropic, and the first harmonised AI Act standard is published."
   },
   {
    "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
