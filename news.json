@@ -1,20 +1,34 @@
 {
- "updated": "2026-12-08T01:59:11.802Z",
+ "updated": "2026-12-08T18:23:39.741Z",
  "status": {
+  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "CISA News": 0,
+  "Schneier on Security": 4,
   "NIST News": 5,
   "Simon Willison": 13,
-  "Embrace The Red": 231,
   "OWASP GenAI Security Project": 10,
-  "Schneier on Security": 4,
   "Microsoft Security Blog": 4,
-  "BleepingComputer": 3,
-  "The Hacker News": 21,
+  "BleepingComputer": 2,
+  "The Hacker News": 19,
   "Google Security Blog": 7,
-  "Dark Reading": 25
+  "Dark Reading": 24
  },
  "items": [
+  {
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "date": "2026-12-08T11:39:46.000Z",
+   "source": "The Hacker News",
+   "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizatio"
+  },
+  {
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "date": "2026-12-08T07:36:09.000Z",
+   "source": "BleepingComputer",
+   "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]"
+  },
   {
    "title": "AARP takes systems offline over AI-related security concerns",
    "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
@@ -84,20 +98,6 @@
    "date": "2026-12-07T05:33:18.000Z",
    "source": "Simon Willison",
    "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that c"
-  },
-  {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "date": "2026-12-06T21:27:55.000Z",
-   "source": "BleepingComputer",
-   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]"
-  },
-  {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "date": "2026-12-06T17:23:14.000Z",
-   "source": "BleepingComputer",
-   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]"
   },
   {
    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
@@ -324,32 +324,11 @@
    "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send "
   },
   {
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "date": "2026-12-01T12:36:27.000Z",
-   "source": "The Hacker News",
-   "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company"
-  },
-  {
    "title": "A Three-Point Plan for AI Regulation",
    "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
    "date": "2026-12-01T12:02:04.000Z",
    "source": "Schneier on Security",
    "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a compell"
-  },
-  {
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "date": "2026-12-01T10:23:27.000Z",
-   "source": "The Hacker News",
-   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got "
-  },
-  {
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "date": "2026-12-01T06:26:48.000Z",
-   "source": "The Hacker News",
-   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took"
   },
   {
    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
@@ -483,13 +462,6 @@
    "date": "2026-11-21T01:31:23.000Z",
    "source": "Dark Reading",
    "summary": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice."
-  },
-  {
-   "title": "In Security, Words Matter as Much as Tools — Maybe More",
-   "link": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
-   "date": "2026-11-20T18:35:40.000Z",
-   "source": "Dark Reading",
-   "summary": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise."
   },
   {
    "title": "Security for the agentic era, powered by Microsoft Perception",
