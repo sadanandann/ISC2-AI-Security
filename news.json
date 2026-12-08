@@ -1,20 +1,76 @@
 {
- "updated": "2026-12-07T08:07:50.716Z",
+ "updated": "2026-12-08T01:59:11.802Z",
  "status": {
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "Embrace The Red": 231,
   "CISA News": 0,
-  "Simon Willison": 12,
-  "OWASP GenAI Security Project": 10,
-  "Microsoft Security Blog": 4,
-  "Schneier on Security": 3,
-  "BleepingComputer": 4,
   "NIST News": 5,
+  "Simon Willison": 13,
+  "Embrace The Red": 231,
+  "OWASP GenAI Security Project": 10,
+  "Schneier on Security": 4,
+  "Microsoft Security Blog": 4,
+  "BleepingComputer": 3,
   "The Hacker News": 21,
-  "Dark Reading": 28,
-  "Google Security Blog": 7
+  "Google Security Blog": 7,
+  "Dark Reading": 25
  },
  "items": [
+  {
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "date": "2026-12-08T01:25:53.000Z",
+   "source": "BleepingComputer",
+   "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]"
+  },
+  {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "link": "https://simonwillison.net/2026/Dec/7/llm/",
+   "date": "2026-12-07T23:57:32.000Z",
+   "source": "Simon Willison",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two bigges"
+  },
+  {
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "date": "2026-12-07T21:46:56.000Z",
+   "source": "Simon Willison",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran"
+  },
+  {
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "date": "2026-12-07T17:50:04.000Z",
+   "source": "The Hacker News",
+   "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human gu"
+  },
+  {
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "date": "2026-12-07T16:12:42.000Z",
+   "source": "The Hacker News",
+   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What'"
+  },
+  {
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "date": "2026-12-07T13:44:30.000Z",
+   "source": "The Hacker News",
+   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activ"
+  },
+  {
+   "title": "Privacy Violations in LLMs",
+   "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+   "date": "2026-12-07T12:03:20.000Z",
+   "source": "Schneier on Security",
+   "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer da"
+  },
+  {
+   "title": "datasette-llm 0.3a0",
+   "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "date": "2026-12-07T07:03:41.000Z",
+   "source": "Simon Willison",
+   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the "
+  },
   {
    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
    "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
@@ -56,13 +112,6 @@
    "date": "2026-12-05T23:12:52.000Z",
    "source": "Simon Willison",
    "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can config"
-  },
-  {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "date": "2026-12-05T19:29:11.000Z",
-   "source": "BleepingComputer",
-   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
   },
   {
    "title": "Quoting Joint statement from OpenAI and Anthropic",
@@ -114,13 +163,6 @@
    "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic."
   },
   {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "date": "2026-12-04T15:00:10.000Z",
-   "source": "BleepingComputer",
-   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execut"
-  },
-  {
    "title": "Who's Responsible for the AI Agents Running in Your Network?",
    "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
    "date": "2026-12-04T15:00:00.000Z",
@@ -132,7 +174,7 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
    "date": "2026-12-04T14:14:58.000Z",
    "source": "Dark Reading",
-   "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear."
+   "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
   },
   {
    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
@@ -310,20 +352,6 @@
    "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took"
   },
   {
-   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "date": "2026-12-01T05:27:31.000Z",
-   "source": "The Hacker News",
-   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep yo"
-  },
-  {
-   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "date": "2026-12-01T02:29:47.000Z",
-   "source": "The Hacker News",
-   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data s"
-  },
-  {
    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
    "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
    "date": "2026-11-30T23:02:20.000Z",
@@ -357,13 +385,6 @@
    "date": "2026-11-30T19:15:23.000Z",
    "source": "Dark Reading",
    "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption."
-  },
-  {
-   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "date": "2026-11-30T17:53:41.000Z",
-   "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the"
   },
   {
    "title": "Will AI Break Cryptography This Week?",
@@ -406,20 +427,6 @@
    "date": "2026-11-27T15:27:20.000Z",
    "source": "Dark Reading",
    "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
-  },
-  {
-   "title": "datasette-mcp 0.4",
-   "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-   "date": "2026-11-27T00:26:17.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette"
-  },
-  {
-   "title": "Quoting Jack Despain Zhou",
-   "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "date": "2026-11-26T15:09:31.000Z",
-   "source": "Simon Willison",
-   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostens"
   },
   {
    "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
@@ -485,27 +492,6 @@
    "summary": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise."
   },
   {
-   "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-   "link": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-   "date": "2026-11-20T17:04:04.000Z",
-   "source": "Dark Reading",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage."
-  },
-  {
-   "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
-   "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
-   "date": "2026-11-20T13:51:30.000Z",
-   "source": "Dark Reading",
-   "summary": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems."
-  },
-  {
-   "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
-   "link": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
-   "date": "2026-11-19T22:40:03.000Z",
-   "source": "Dark Reading",
-   "summary": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions."
-  },
-  {
    "title": "Security for the agentic era, powered by Microsoft Perception",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
    "date": "2026-11-17T18:14:00.000Z",
@@ -525,13 +511,6 @@
    "date": "2026-10-13T22:00:40.000Z",
    "source": "Embrace The Red",
    "summary": "A . is all you need! Today Microsoft shipped the patch for a vulnerability in Visual Studio Copilot that I reported in August. Microsoft classified it as Important severity Remote Code Execution vulnerability. At the root cause it allows Copilot in Visual Studio or SQL Server Man"
-  },
-  {
-   "title": "GenAI and Agentic AI Exploit Roundup Q3 2026",
-   "link": "https://genai.owasp.org/2026/10/08/genai-and-agentic-ai-exploit-roundup-q3-2026/?utm_source=rss&utm_medium=rss&utm_campaign=genai-and-agentic-ai-exploit-roundup-q3-2026",
-   "date": "2026-10-08T12:07:42.000Z",
-   "source": "OWASP GenAI Security Project",
-   "summary": "Coverage period: July 1, 2026 through September 30, 2026 Overview This roundup consolidates selected major AI-related security incidents and exploit disclosures reported during the coverage period. It aligns each entry to the OWASP Top 10 for LLM Applications 2026 and the OWASP T"
   }
  ]
 }
