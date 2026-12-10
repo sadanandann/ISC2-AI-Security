@@ -1,20 +1,83 @@
 {
- "updated": "2026-12-09T11:20:24.379Z",
+ "updated": "2026-12-10T02:59:44.275Z",
  "status": {
   "Embrace The Red": 231,
-  "EU AI Act Newsletter": "failed: HTTP 403",
   "CISA News": 0,
-  "Schneier on Security": 4,
-  "Simon Willison": 12,
-  "NIST News": 5,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
+  "NIST News": 5,
+  "Simon Willison": 13,
+  "Schneier on Security": 4,
   "Microsoft Security Blog": 4,
-  "BleepingComputer": 2,
-  "The Hacker News": 18,
+  "The Hacker News": 17,
+  "BleepingComputer": 3,
   "Google Security Blog": 7,
-  "Dark Reading": 23
+  "Dark Reading": 24
  },
  "items": [
+  {
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "date": "2026-12-09T23:56:27.000Z",
+   "source": "Simon Willison",
+   "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Ag"
+  },
+  {
+   "title": "datasette-llama-server 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "date": "2026-12-09T22:49:53.000Z",
+   "source": "Simon Willison",
+   "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provid"
+  },
+  {
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "date": "2026-12-09T21:14:07.000Z",
+   "source": "Dark Reading",
+   "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component."
+  },
+  {
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "date": "2026-12-09T20:11:08.000Z",
+   "source": "BleepingComputer",
+   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]"
+  },
+  {
+   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "date": "2026-12-09T16:58:35.000Z",
+   "source": "Dark Reading",
+   "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents."
+  },
+  {
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "date": "2026-12-09T15:41:45.000Z",
+   "source": "Dark Reading",
+   "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking."
+  },
+  {
+   "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+   "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+   "date": "2026-12-09T12:03:32.000Z",
+   "source": "Schneier on Security",
+   "summary": "This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our mess"
+  },
+  {
+   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+   "link": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "date": "2026-12-09T12:00:00.000Z",
+   "source": "NIST News",
+   "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0."
+  },
+  {
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "date": "2026-12-09T11:30:00.000Z",
+   "source": "The Hacker News",
+   "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows t"
+  },
   {
    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
    "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
@@ -268,20 +331,6 @@
    "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms."
   },
   {
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "date": "2026-12-03T08:56:46.000Z",
-   "source": "The Hacker News",
-   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service cr"
-  },
-  {
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "date": "2026-12-03T07:03:36.000Z",
-   "source": "The Hacker News",
-   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of s"
-  },
-  {
    "title": "Quoting Matthew Prince",
    "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
    "date": "2026-12-03T05:06:41.000Z",
@@ -359,13 +408,6 @@
    "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
   },
   {
-   "title": "Week Progress",
-   "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-   "date": "2026-11-30T19:57:27.000Z",
-   "source": "Simon Willison",
-   "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visua"
-  },
-  {
    "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
    "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
    "date": "2026-11-30T19:36:32.000Z",
@@ -392,13 +434,6 @@
    "date": "2026-11-30T15:48:50.000Z",
    "source": "Dark Reading",
    "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
-  },
-  {
-   "title": "Reclaiming AI for the Public Good",
-   "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-   "date": "2026-11-30T12:03:29.000Z",
-   "source": "Schneier on Security",
-   "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it ne"
   },
   {
    "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
@@ -434,20 +469,6 @@
    "date": "2026-11-24T23:30:19.000Z",
    "source": "Dark Reading",
    "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research."
-  },
-  {
-   "title": "How Southeastern University Got a Handle on Its Data",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
-   "date": "2026-11-24T15:46:46.000Z",
-   "source": "Dark Reading",
-   "summary": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption."
-  },
-  {
-   "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-   "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-   "date": "2026-11-23T21:21:42.000Z",
-   "source": "Dark Reading",
-   "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents."
   },
   {
    "title": "Security for the agentic era, powered by Microsoft Perception",
