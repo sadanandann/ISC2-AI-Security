@@ -1,20 +1,34 @@
 {
- "updated": "2026-12-11T15:04:24.669Z",
+ "updated": "2026-12-12T09:33:20.504Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
+  "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
-  "Schneier on Security": 3,
   "CISA News": 0,
-  "BleepingComputer": 2,
-  "NIST News": 5,
   "Simon Willison": 13,
   "Microsoft Security Blog": 3,
-  "The Hacker News": 14,
-  "Google Security Blog": 7,
-  "Dark Reading": 25
+  "Schneier on Security": 3,
+  "BleepingComputer": 1,
+  "NIST News": 5,
+  "Dark Reading": 23,
+  "The Hacker News": 13,
+  "Google Security Blog": 7
  },
  "items": [
+  {
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "date": "2026-12-12T03:20:24.000Z",
+   "source": "Microsoft Security Blog",
+   "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI a"
+  },
+  {
+   "title": "GPT-6.3 Astra",
+   "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "date": "2026-12-11T22:30:41.000Z",
+   "source": "Simon Willison",
+   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas"
+  },
   {
    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
@@ -56,13 +70,6 @@
    "date": "2026-12-10T17:43:18.000Z",
    "source": "The Hacker News",
    "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data"
-  },
-  {
-   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-   "date": "2026-12-10T12:15:11.000Z",
-   "source": "BleepingComputer",
-   "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]"
   },
   {
    "title": "Character.ai Wants to Sell Its Personal Data",
@@ -247,13 +254,6 @@
    "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the "
   },
   {
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "date": "2026-12-07T05:42:14.000Z",
-   "source": "The Hacker News",
-   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a cas"
-  },
-  {
    "title": "LLM UI Smells & How to Avoid Them",
    "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "date": "2026-12-07T05:33:18.000Z",
@@ -329,13 +329,6 @@
    "date": "2026-12-03T09:00:00.000Z",
    "source": "Dark Reading",
    "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms."
-  },
-  {
-   "title": "Quoting Matthew Prince",
-   "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-   "date": "2026-12-03T05:06:41.000Z",
-   "source": "Simon Willison",
-   "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince "
   },
   {
    "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
@@ -420,27 +413,6 @@
    "date": "2026-11-27T15:27:20.000Z",
    "source": "Dark Reading",
    "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
-  },
-  {
-   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-   "date": "2026-11-25T18:09:06.000Z",
-   "source": "Microsoft Security Blog",
-   "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web applic"
-  },
-  {
-   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "date": "2026-11-25T15:00:00.000Z",
-   "source": "Dark Reading",
-   "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable."
-  },
-  {
-   "title": "AI Is Exposing Problems Security Has Lived With for Years",
-   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "date": "2026-11-25T14:06:06.000Z",
-   "source": "Dark Reading",
-   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks."
   },
   {
    "title": "Visual Studio Copilot and SSMS Remote Code Execution (CVE-2026-103572)",
