@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13T04:24:59.955Z",
+ "updated": "2026-12-13T21:33:30.963Z",
  "status": {
-  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
+  "Embrace The Red": 231,
   "NIST News": 5,
-  "CISA News": 0,
   "Simon Willison": 13,
+  "CISA News": 0,
   "Schneier on Security": 3,
   "Microsoft Security Blog": 3,
   "BleepingComputer": 3,
-  "The Hacker News": 14,
+  "The Hacker News": 13,
   "Google Security Blog": 7,
   "Dark Reading": 23
  },
@@ -261,13 +261,6 @@
    "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What'"
   },
   {
-   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "date": "2026-12-07T13:44:30.000Z",
-   "source": "The Hacker News",
-   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activ"
-  },
-  {
    "title": "Privacy Violations in LLMs",
    "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
    "date": "2026-12-07T12:03:20.000Z",
@@ -321,7 +314,7 @@
    "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
    "date": "2026-12-04T18:15:04.000Z",
    "source": "Dark Reading",
-   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic."
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic."
   },
   {
    "title": "Who's Responsible for the AI Agents Running in Your Network?",
@@ -387,11 +380,11 @@
    "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries."
   },
   {
-   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
    "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
    "date": "2026-12-01T21:09:18.000Z",
    "source": "Dark Reading",
-   "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers."
+   "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers."
   },
   {
    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
