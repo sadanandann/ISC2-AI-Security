@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-13T21:33:30.963Z",
+ "updated": "2026-12-14T14:02:15.493Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "Embrace The Red": 231,
-  "NIST News": 5,
-  "Simon Willison": 13,
+  "Simon Willison": 14,
   "CISA News": 0,
-  "Schneier on Security": 3,
-  "Microsoft Security Blog": 3,
-  "BleepingComputer": 3,
-  "The Hacker News": 13,
+  "Schneier on Security": 4,
+  "NIST News": 5,
+  "BleepingComputer": 2,
+  "The Hacker News": 12,
   "Google Security Blog": 7,
-  "Dark Reading": 23
+  "Dark Reading": 23,
+  "Microsoft Security Blog": 3
  },
  "items": [
+  {
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "date": "2026-12-14T13:16:08.000Z",
+   "source": "The Hacker News",
+   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly in"
+  },
+  {
+   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+   "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+   "date": "2026-12-14T12:04:40.000Z",
+   "source": "Schneier on Security",
+   "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated i"
+  },
+  {
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "date": "2026-12-14T07:57:25.000Z",
+   "source": "The Hacker News",
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. T"
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "date": "2026-12-13T22:16:51.000Z",
+   "source": "Simon Willison",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achie"
+  },
   {
    "title": "datasette-auth-atproto 0.1",
    "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
@@ -63,13 +91,6 @@
    "date": "2026-12-11T12:40:00.000Z",
    "source": "The Hacker News",
    "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed a"
-  },
-  {
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "date": "2026-12-11T09:34:17.000Z",
-   "source": "BleepingComputer",
-   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]"
   },
   {
    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
@@ -226,13 +247,6 @@
    "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or C"
   },
   {
-   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-   "date": "2026-12-08T11:39:46.000Z",
-   "source": "The Hacker News",
-   "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizatio"
-  },
-  {
    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
    "link": "https://simonwillison.net/2026/Dec/7/llm/",
    "date": "2026-12-07T23:57:32.000Z",
@@ -245,20 +259,6 @@
    "date": "2026-12-07T21:46:56.000Z",
    "source": "Simon Willison",
    "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran"
-  },
-  {
-   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "date": "2026-12-07T17:50:04.000Z",
-   "source": "The Hacker News",
-   "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human gu"
-  },
-  {
-   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "date": "2026-12-07T16:12:42.000Z",
-   "source": "The Hacker News",
-   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What'"
   },
   {
    "title": "Privacy Violations in LLMs",
