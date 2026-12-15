@@ -1,20 +1,76 @@
 {
- "updated": "2026-12-14T14:02:15.493Z",
+ "updated": "2026-12-15T13:55:31.885Z",
  "status": {
   "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "Embrace The Red": 231,
-  "Simon Willison": 14,
   "CISA News": 0,
-  "Schneier on Security": 4,
+  "Simon Willison": 12,
   "NIST News": 5,
-  "BleepingComputer": 2,
+  "Schneier on Security": 5,
+  "BleepingComputer": 0,
   "The Hacker News": 12,
-  "Google Security Blog": 7,
-  "Dark Reading": 23,
-  "Microsoft Security Blog": 3
+  "Dark Reading": 24,
+  "Microsoft Security Blog": 4,
+  "Google Security Blog": 7
  },
  "items": [
+  {
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "date": "2026-12-15T12:35:00.000Z",
+   "source": "The Hacker News",
+   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypas"
+  },
+  {
+   "title": "AI Recovers Typing from Audio",
+   "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+   "date": "2026-12-15T12:03:49.000Z",
+   "source": "Schneier on Security",
+   "summary": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone."
+  },
+  {
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "date": "2026-12-15T11:00:00.000Z",
+   "source": "The Hacker News",
+   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assist"
+  },
+  {
+   "title": "Quoting Sarah Drasner",
+   "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "date": "2026-12-14T23:01:10.000Z",
+   "source": "Simon Willison",
+   "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugi"
+  },
+  {
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "date": "2026-12-14T22:32:08.000Z",
+   "source": "Dark Reading",
+   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days."
+  },
+  {
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "date": "2026-12-14T18:45:07.000Z",
+   "source": "Microsoft Security Blog",
+   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensi"
+  },
+  {
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "date": "2026-12-14T15:37:39.000Z",
+   "source": "The Hacker News",
+   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some har"
+  },
+  {
+   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "date": "2026-12-14T15:33:19.000Z",
+   "source": "Dark Reading",
+   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far."
+  },
   {
    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
@@ -49,20 +105,6 @@
    "date": "2026-12-12T23:35:39.000Z",
    "source": "Simon Willison",
    "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even "
-  },
-  {
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "date": "2026-12-12T15:16:54.000Z",
-   "source": "BleepingComputer",
-   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
-  },
-  {
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "date": "2026-12-12T14:10:19.000Z",
-   "source": "BleepingComputer",
-   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into de"
   },
   {
    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
@@ -205,13 +247,6 @@
    "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows t"
   },
   {
-   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-   "date": "2026-12-09T04:52:38.000Z",
-   "source": "The Hacker News",
-   "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develo"
-  },
-  {
    "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
    "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
    "date": "2026-12-08T21:38:32.000Z",
@@ -231,20 +266,6 @@
    "date": "2026-12-08T19:17:25.000Z",
    "source": "Simon Willison",
    "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis"
-  },
-  {
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "date": "2026-12-08T16:41:03.000Z",
-   "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to"
-  },
-  {
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "date": "2026-12-08T13:31:48.000Z",
-   "source": "The Hacker News",
-   "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or C"
   },
   {
    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -280,27 +301,6 @@
    "date": "2026-12-07T05:33:18.000Z",
    "source": "Simon Willison",
    "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that c"
-  },
-  {
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "date": "2026-12-05T23:57:34.000Z",
-   "source": "Simon Willison",
-   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration wi"
-  },
-  {
-   "title": "datasette-llm 0.2a0",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "date": "2026-12-05T23:12:52.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can config"
-  },
-  {
-   "title": "Quoting Joint statement from OpenAI and Anthropic",
-   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-   "date": "2026-12-05T18:13:53.000Z",
-   "source": "Simon Willison",
-   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s"
   },
   {
    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
@@ -420,13 +420,6 @@
    "date": "2026-11-30T15:48:50.000Z",
    "source": "Dark Reading",
    "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
-  },
-  {
-   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-   "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-   "date": "2026-11-27T15:27:20.000Z",
-   "source": "Dark Reading",
-   "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
   }
  ]
 }
