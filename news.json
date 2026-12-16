@@ -1,20 +1,41 @@
 {
- "updated": "2026-12-16T08:33:19.412Z",
+ "updated": "2026-12-16T21:03:26.518Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "CISA News": 0,
-  "Schneier on Security": 5,
   "Embrace The Red": 231,
-  "Simon Willison": 8,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "NIST News": 5,
-  "BleepingComputer": 1,
-  "The Hacker News": 12,
+  "Simon Willison": 8,
+  "CISA News": 0,
+  "OWASP GenAI Security Project": 10,
+  "BleepingComputer": 2,
+  "Schneier on Security": 5,
+  "The Hacker News": 10,
   "Google Security Blog": 7,
-  "Dark Reading": 21,
+  "Dark Reading": 20,
   "Microsoft Security Blog": 5
  },
  "items": [
+  {
+   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+   "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+   "date": "2026-12-16T14:46:24.000Z",
+   "source": "Dark Reading",
+   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
+  },
+  {
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "date": "2026-12-16T09:34:00.000Z",
+   "source": "BleepingComputer",
+   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]"
+  },
+  {
+   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+   "date": "2026-12-15T22:23:42.000Z",
+   "source": "Dark Reading",
+   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys."
+  },
   {
    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
    "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
@@ -198,25 +219,11 @@
    "summary": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we’ve seen data as a valuable asset in a bankruptcy proceeding."
   },
   {
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "date": "2026-12-10T10:45:54.000Z",
-   "source": "The Hacker News",
-   "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command int"
-  },
-  {
    "title": "Quoting Claude Model 4",
    "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
    "date": "2026-12-10T07:35:15.000Z",
    "source": "Simon Willison",
    "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and"
-  },
-  {
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "date": "2026-12-10T06:25:53.000Z",
-   "source": "The Hacker News",
-   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interf"
   },
   {
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -364,27 +371,6 @@
    "date": "2026-12-01T22:34:57.000Z",
    "source": "Microsoft Security Blog",
    "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog ."
-  },
-  {
-   "title": "Canada Spots AI Threats to Government Networks",
-   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "date": "2026-12-01T21:33:10.000Z",
-   "source": "Dark Reading",
-   "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries."
-  },
-  {
-   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
-   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "date": "2026-12-01T21:09:18.000Z",
-   "source": "Dark Reading",
-   "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers."
-  },
-  {
-   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-   "date": "2026-11-30T23:02:20.000Z",
-   "source": "Dark Reading",
-   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test."
   }
  ]
 }
