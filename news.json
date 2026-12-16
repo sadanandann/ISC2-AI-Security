@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-15T13:55:31.885Z",
+ "updated": "2026-12-16T08:33:19.412Z",
  "status": {
   "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "Embrace The Red": 231,
   "CISA News": 0,
-  "Simon Willison": 12,
-  "NIST News": 5,
   "Schneier on Security": 5,
-  "BleepingComputer": 0,
+  "Embrace The Red": 231,
+  "Simon Willison": 8,
+  "NIST News": 5,
+  "BleepingComputer": 1,
   "The Hacker News": 12,
-  "Dark Reading": 24,
-  "Microsoft Security Blog": 4,
-  "Google Security Blog": 7
+  "Google Security Blog": 7,
+  "Dark Reading": 21,
+  "Microsoft Security Blog": 5
  },
  "items": [
+  {
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "date": "2026-12-15T22:06:45.000Z",
+   "source": "Dark Reading",
+   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
+  },
+  {
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "date": "2026-12-15T20:00:03.000Z",
+   "source": "BleepingComputer",
+   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]"
+  },
+  {
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "date": "2026-12-15T19:15:00.000Z",
+   "source": "Microsoft Security Blog",
+   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCol"
+  },
+  {
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "date": "2026-12-15T14:27:17.000Z",
+   "source": "The Hacker News",
+   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive"
+  },
   {
    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
@@ -72,7 +100,7 @@
    "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far."
   },
   {
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
    "date": "2026-12-14T13:16:08.000Z",
    "source": "The Hacker News",
@@ -240,13 +268,6 @@
    "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0."
   },
   {
-   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "date": "2026-12-09T11:30:00.000Z",
-   "source": "The Hacker News",
-   "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows t"
-  },
-  {
    "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
    "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
    "date": "2026-12-08T21:38:32.000Z",
@@ -268,39 +289,11 @@
    "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis"
   },
   {
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "link": "https://simonwillison.net/2026/Dec/7/llm/",
-   "date": "2026-12-07T23:57:32.000Z",
-   "source": "Simon Willison",
-   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two bigges"
-  },
-  {
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "date": "2026-12-07T21:46:56.000Z",
-   "source": "Simon Willison",
-   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran"
-  },
-  {
    "title": "Privacy Violations in LLMs",
    "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
    "date": "2026-12-07T12:03:20.000Z",
    "source": "Schneier on Security",
    "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer da"
-  },
-  {
-   "title": "datasette-llm 0.3a0",
-   "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-   "date": "2026-12-07T07:03:41.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the "
-  },
-  {
-   "title": "LLM UI Smells & How to Avoid Them",
-   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "date": "2026-12-07T05:33:18.000Z",
-   "source": "Simon Willison",
-   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that c"
   },
   {
    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
@@ -392,34 +385,6 @@
    "date": "2026-11-30T23:02:20.000Z",
    "source": "Dark Reading",
    "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test."
-  },
-  {
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "date": "2026-11-30T22:09:52.000Z",
-   "source": "Dark Reading",
-   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
-  },
-  {
-   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-   "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-   "date": "2026-11-30T19:36:32.000Z",
-   "source": "Dark Reading",
-   "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations."
-  },
-  {
-   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-   "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-   "date": "2026-11-30T19:15:23.000Z",
-   "source": "Dark Reading",
-   "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption."
-  },
-  {
-   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-   "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-   "date": "2026-11-30T15:48:50.000Z",
-   "source": "Dark Reading",
-   "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
   }
  ]
 }
