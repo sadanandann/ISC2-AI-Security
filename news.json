@@ -1,20 +1,76 @@
 {
- "updated": "2026-12-17T13:01:40.760Z",
+ "updated": "2026-12-17T22:04:10.014Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "CISA News": 0,
-  "Simon Willison": 8,
   "Schneier on Security": 4,
-  "NIST News": 5,
-  "BleepingComputer": 1,
-  "The Hacker News": 10,
+  "CISA News": 0,
+  "OWASP GenAI Security Project": 10,
+  "NIST News": 6,
+  "BleepingComputer": 2,
+  "Microsoft Security Blog": 5,
+  "Simon Willison": 7,
+  "The Hacker News": 13,
   "Google Security Blog": 7,
-  "Dark Reading": 20,
-  "Microsoft Security Blog": 5
+  "Dark Reading": 20
  },
  "items": [
+  {
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "date": "2026-12-17T21:30:07.000Z",
+   "source": "Dark Reading",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety."
+  },
+  {
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "date": "2026-12-17T18:55:47.000Z",
+   "source": "The Hacker News",
+   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What"
+  },
+  {
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "date": "2026-12-17T15:29:51.000Z",
+   "source": "BleepingComputer",
+   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]"
+  },
+  {
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "date": "2026-12-17T14:49:19.000Z",
+   "source": "The Hacker News",
+   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repos"
+  },
+  {
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "date": "2026-12-17T14:24:20.000Z",
+   "source": "The Hacker News",
+   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also can"
+  },
+  {
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "date": "2026-12-17T12:40:00.000Z",
+   "source": "The Hacker News",
+   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbs"
+  },
+  {
+   "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+   "link": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+   "date": "2026-12-17T12:00:00.000Z",
+   "source": "NIST News",
+   "summary": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio."
+  },
+  {
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "date": "2026-12-17T11:30:39.000Z",
+   "source": "The Hacker News",
+   "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of t"
+  },
   {
    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
@@ -191,20 +247,6 @@
    "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas"
   },
   {
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "date": "2026-12-11T12:40:00.000Z",
-   "source": "The Hacker News",
-   "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed a"
-  },
-  {
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "date": "2026-12-11T08:13:21.000Z",
-   "source": "The Hacker News",
-   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the "
-  },
-  {
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
    "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
    "date": "2026-12-10T21:43:49.000Z",
@@ -238,13 +280,6 @@
    "date": "2026-12-09T23:56:27.000Z",
    "source": "Simon Willison",
    "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Ag"
-  },
-  {
-   "title": "datasette-llama-server 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-   "date": "2026-12-09T22:49:53.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provid"
   },
   {
    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -343,13 +378,6 @@
    "date": "2026-12-02T21:57:23.000Z",
    "source": "Dark Reading",
    "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games."
-  },
-  {
-   "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-   "date": "2026-12-02T20:53:15.000Z",
-   "source": "Dark Reading",
-   "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch."
   },
   {
    "title": "Threat actors use AI-assisted framework to target Linux systems",
