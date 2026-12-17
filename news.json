@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-17T05:50:52.222Z",
+ "updated": "2026-12-17T13:01:40.760Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
-  "Simon Willison": 8,
-  "NIST News": 5,
-  "Schneier on Security": 5,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "CISA News": 0,
-  "BleepingComputer": 2,
+  "Simon Willison": 8,
+  "Schneier on Security": 4,
+  "NIST News": 5,
+  "BleepingComputer": 1,
   "The Hacker News": 10,
   "Google Security Blog": 7,
-  "Dark Reading": 21,
+  "Dark Reading": 20,
   "Microsoft Security Blog": 5
  },
  "items": [
+  {
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "date": "2026-12-17T08:01:26.000Z",
+   "source": "The Hacker News",
+   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text comm"
+  },
   {
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
@@ -42,13 +49,6 @@
    "date": "2026-12-16T14:46:24.000Z",
    "source": "Dark Reading",
    "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
-  },
-  {
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "date": "2026-12-16T09:34:00.000Z",
-   "source": "BleepingComputer",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]"
   },
   {
    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
@@ -219,13 +219,6 @@
    "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns."
   },
   {
-   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "date": "2026-12-10T17:43:18.000Z",
-   "source": "The Hacker News",
-   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data"
-  },
-  {
    "title": "Character.ai Wants to Sell Its Personal Data",
    "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
    "date": "2026-12-10T12:03:43.000Z",
@@ -303,13 +296,6 @@
    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Mic"
   },
   {
-   "title": "Privacy Violations in LLMs",
-   "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-   "date": "2026-12-07T12:03:20.000Z",
-   "source": "Schneier on Security",
-   "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer da"
-  },
-  {
    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
    "date": "2026-12-04T18:59:17.000Z",
@@ -364,13 +350,6 @@
    "date": "2026-12-02T20:53:15.000Z",
    "source": "Dark Reading",
    "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch."
-  },
-  {
-   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "date": "2026-12-02T14:46:10.000Z",
-   "source": "Dark Reading",
-   "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website."
   },
   {
    "title": "Threat actors use AI-assisted framework to target Linux systems",
