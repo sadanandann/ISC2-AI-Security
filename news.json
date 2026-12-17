@@ -1,20 +1,41 @@
 {
- "updated": "2026-12-16T21:03:26.518Z",
+ "updated": "2026-12-17T05:50:52.222Z",
  "status": {
-  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "NIST News": 5,
-  "Simon Willison": 8,
-  "CISA News": 0,
   "OWASP GenAI Security Project": 10,
-  "BleepingComputer": 2,
+  "Embrace The Red": 231,
+  "Simon Willison": 8,
+  "NIST News": 5,
   "Schneier on Security": 5,
+  "CISA News": 0,
+  "BleepingComputer": 2,
   "The Hacker News": 10,
   "Google Security Blog": 7,
-  "Dark Reading": 20,
+  "Dark Reading": 21,
   "Microsoft Security Blog": 5
  },
  "items": [
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "date": "2026-12-17T01:34:34.000Z",
+   "source": "BleepingComputer",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]"
+  },
+  {
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "date": "2026-12-16T22:23:17.000Z",
+   "source": "Dark Reading",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
+  },
+  {
+   "title": "xkcd 3338: Internet Friends",
+   "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "date": "2026-12-16T22:17:40.000Z",
+   "source": "Simon Willison",
+   "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
+  },
   {
    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
@@ -42,13 +63,6 @@
    "date": "2026-12-15T22:06:45.000Z",
    "source": "Dark Reading",
    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
-  },
-  {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "date": "2026-12-15T20:00:03.000Z",
-   "source": "BleepingComputer",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]"
   },
   {
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
@@ -287,13 +301,6 @@
    "date": "2026-12-08T19:31:32.000Z",
    "source": "Microsoft Security Blog",
    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Mic"
-  },
-  {
-   "title": "Quoting Anthropic",
-   "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-   "date": "2026-12-08T19:17:25.000Z",
-   "source": "Simon Willison",
-   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis"
   },
   {
    "title": "Privacy Violations in LLMs",
