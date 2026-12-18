@@ -1,20 +1,34 @@
 {
- "updated": "2026-12-18T12:43:38.478Z",
+ "updated": "2026-12-18T21:58:36.264Z",
  "status": {
-  "EU AI Act Newsletter": 20,
-  "OWASP GenAI Security Project": 10,
-  "Schneier on Security": 5,
-  "CISA News": 0,
-  "Embrace The Red": 231,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "Simon Willison": 6,
-  "BleepingComputer": 1,
   "NIST News": 6,
+  "Embrace The Red": 231,
+  "CISA News": 0,
+  "OWASP GenAI Security Project": 10,
+  "BleepingComputer": 2,
+  "Schneier on Security": 5,
+  "The Hacker News": 13,
   "Google Security Blog": 7,
-  "The Hacker News": 14,
-  "Dark Reading": 19,
+  "Dark Reading": 18,
   "Microsoft Security Blog": 4
  },
  "items": [
+  {
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "date": "2026-12-18T21:36:22.000Z",
+   "source": "Dark Reading",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+  },
+  {
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "date": "2026-12-18T15:00:10.000Z",
+   "source": "BleepingComputer",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behav"
+  },
   {
    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
@@ -219,13 +233,6 @@
    "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far."
   },
   {
-   "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "date": "2026-12-14T13:16:08.000Z",
-   "source": "The Hacker News",
-   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly in"
-  },
-  {
    "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
    "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
    "date": "2026-12-14T12:04:40.000Z",
@@ -331,13 +338,6 @@
    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Mic"
   },
   {
-   "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
-   "date": "2026-12-08T07:53:10.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The AI Act’s ban on AI systems that generate non-consensual intimate material and child sexual abuse material now applies."
-  },
-  {
    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
    "date": "2026-12-04T18:59:17.000Z",
@@ -364,55 +364,6 @@
    "date": "2026-12-04T14:14:58.000Z",
    "source": "Dark Reading",
    "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
-  },
-  {
-   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "date": "2026-12-03T21:47:22.000Z",
-   "source": "Dark Reading",
-   "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises."
-  },
-  {
-   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "date": "2026-12-03T09:00:00.000Z",
-   "source": "Dark Reading",
-   "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms."
-  },
-  {
-   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
-   "date": "2026-11-24T07:44:37.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
-  },
-  {
-   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
-   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
-   "date": "2026-11-17T07:47:40.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
-  },
-  {
-   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
-   "date": "2026-11-10T07:58:06.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
-  },
-  {
-   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
-   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
-   "date": "2026-11-03T07:31:14.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
-  },
-  {
-   "title": "The EU AI Act Newsletter #113: A Special Meeting on Loss of Control",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-113-a-special",
-   "date": "2026-10-20T05:29:31.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Scientific Panel briefs Virkkunen on recent incidents, the AI Office investigates OpenAI and Anthropic, and the first harmonised AI Act standard is published."
   }
  ]
 }
