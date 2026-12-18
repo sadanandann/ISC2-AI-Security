@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-17T22:04:10.014Z",
+ "updated": "2026-12-18T05:21:05.999Z",
  "status": {
+  "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
+  "Simon Willison": 6,
   "Schneier on Security": 4,
-  "CISA News": 0,
-  "OWASP GenAI Security Project": 10,
   "NIST News": 6,
+  "CISA News": 0,
   "BleepingComputer": 2,
-  "Microsoft Security Blog": 5,
-  "Simon Willison": 7,
   "The Hacker News": 13,
   "Google Security Blog": 7,
-  "Dark Reading": 20
+  "Dark Reading": 19,
+  "Microsoft Security Blog": 4
  },
  "items": [
   {
@@ -275,13 +275,6 @@
    "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and"
   },
   {
-   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-   "date": "2026-12-09T23:56:27.000Z",
-   "source": "Simon Willison",
-   "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Ag"
-  },
-  {
    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
    "date": "2026-12-09T21:14:07.000Z",
@@ -371,20 +364,6 @@
    "date": "2026-12-03T09:00:00.000Z",
    "source": "Dark Reading",
    "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms."
-  },
-  {
-   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-   "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-   "date": "2026-12-02T21:57:23.000Z",
-   "source": "Dark Reading",
-   "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games."
-  },
-  {
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-   "date": "2026-12-01T22:34:57.000Z",
-   "source": "Microsoft Security Blog",
-   "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog ."
   }
  ]
 }
