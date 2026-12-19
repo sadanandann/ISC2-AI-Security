@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-19T12:04:15.713Z",
+ "updated": "2026-12-19T17:03:08.949Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "Embrace The Red": 231,
+  "Schneier on Security": 4,
   "CISA News": 0,
   "NIST News": 6,
   "Simon Willison": 5,
-  "Schneier on Security": 4,
   "BleepingComputer": 2,
   "The Hacker News": 13,
-  "Google Security Blog": 7,
   "Dark Reading": 18,
+  "Google Security Blog": 7,
   "Microsoft Security Blog": 4
  },
  "items": [
+  {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "date": "2026-12-19T15:26:32.000Z",
+   "source": "BleepingComputer",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [.."
+  },
   {
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
@@ -84,13 +91,6 @@
    "date": "2026-12-17T18:55:47.000Z",
    "source": "The Hacker News",
    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What"
-  },
-  {
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "date": "2026-12-17T15:29:51.000Z",
-   "source": "BleepingComputer",
-   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]"
   },
   {
    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
