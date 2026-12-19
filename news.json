@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T05:10:22.986Z",
+ "updated": "2026-12-19T12:04:15.713Z",
  "status": {
   "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
+  "CISA News": 0,
   "NIST News": 6,
   "Simon Willison": 5,
-  "CISA News": 0,
   "Schneier on Security": 4,
   "BleepingComputer": 2,
   "The Hacker News": 13,
@@ -15,6 +15,13 @@
   "Microsoft Security Blog": 4
  },
  "items": [
+  {
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "date": "2026-12-19T06:57:04.000Z",
+   "source": "The Hacker News",
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including "
+  },
   {
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
@@ -217,13 +224,6 @@
    "date": "2026-12-14T18:45:07.000Z",
    "source": "Microsoft Security Blog",
    "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensi"
-  },
-  {
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "date": "2026-12-14T15:37:39.000Z",
-   "source": "The Hacker News",
-   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some har"
   },
   {
    "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
