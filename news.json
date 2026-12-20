@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T17:21:20.821Z",
+ "updated": "2026-12-20T21:36:02.096Z",
  "status": {
+  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 231,
+  "NIST News": 6,
   "Simon Willison": 5,
   "Schneier on Security": 4,
-  "NIST News": 6,
   "CISA News": 0,
   "BleepingComputer": 2,
   "The Hacker News": 13,
