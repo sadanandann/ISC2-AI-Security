@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-19T21:16:47.238Z",
+ "updated": "2026-12-20T04:58:27.242Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "NIST News": 6,
-  "CISA News": 0,
-  "Simon Willison": 5,
   "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 231,
+  "EU AI Act Newsletter": 20,
+  "CISA News": 0,
   "Schneier on Security": 4,
+  "Simon Willison": 5,
   "BleepingComputer": 2,
+  "NIST News": 6,
+  "Embrace The Red": 231,
   "The Hacker News": 13,
-  "Dark Reading": 18,
   "Google Security Blog": 7,
+  "Dark Reading": 18,
   "Microsoft Security Blog": 4
  },
  "items": [
+  {
+   "title": "Quoting Maciej Cegłowski",
+   "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "date": "2026-12-19T21:53:24.000Z",
+   "source": "Simon Willison",
+   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants"
+  },
   {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -247,13 +254,6 @@
    "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achie"
   },
   {
-   "title": "datasette-auth-atproto 0.1",
-   "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-   "date": "2026-12-12T23:35:39.000Z",
-   "source": "Simon Willison",
-   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even "
-  },
-  {
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
    "date": "2026-12-12T03:20:24.000Z",
@@ -324,6 +324,13 @@
    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Mic"
   },
   {
+   "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
+   "date": "2026-12-08T07:53:10.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Act’s ban on AI systems that generate non-consensual intimate material and child sexual abuse material now applies."
+  },
+  {
    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
    "date": "2026-12-04T18:59:17.000Z",
@@ -350,6 +357,34 @@
    "date": "2026-12-04T14:14:58.000Z",
    "source": "Dark Reading",
    "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
+  },
+  {
+   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
+   "date": "2026-11-24T07:44:37.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
+  },
+  {
+   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
+   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
+   "date": "2026-11-17T07:47:40.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
+   "date": "2026-11-10T07:58:06.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
+  },
+  {
+   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
+   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
+   "date": "2026-11-03T07:31:14.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
   }
  ]
 }
