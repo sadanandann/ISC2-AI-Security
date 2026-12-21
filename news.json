@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-20T21:36:02.096Z",
+ "updated": "2026-12-21T05:38:48.749Z",
  "status": {
-  "Embrace The Red": 231,
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "OWASP GenAI Security Project": 10,
-  "NIST News": 6,
-  "Simon Willison": 5,
-  "Schneier on Security": 4,
   "CISA News": 0,
+  "Schneier on Security": 4,
+  "Simon Willison": 5,
   "BleepingComputer": 2,
-  "The Hacker News": 13,
+  "OWASP GenAI Security Project": 10,
+  "Microsoft Security Blog": 4,
+  "EU AI Act Newsletter": 20,
+  "Embrace The Red": 231,
+  "NIST News": 6,
   "Google Security Blog": 7,
-  "Dark Reading": 18,
-  "Microsoft Security Blog": 4
+  "The Hacker News": 13,
+  "Dark Reading": 18
  },
  "items": [
   {
@@ -324,6 +324,13 @@
    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Mic"
   },
   {
+   "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
+   "date": "2026-12-08T07:53:10.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Act’s ban on AI systems that generate non-consensual intimate material and child sexual abuse material now applies."
+  },
+  {
    "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
    "date": "2026-12-04T18:59:17.000Z",
@@ -350,6 +357,34 @@
    "date": "2026-12-04T14:14:58.000Z",
    "source": "Dark Reading",
    "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards."
+  },
+  {
+   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
+   "date": "2026-11-24T07:44:37.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
+  },
+  {
+   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
+   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
+   "date": "2026-11-17T07:47:40.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
+   "date": "2026-11-10T07:58:06.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
+  },
+  {
+   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
+   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
+   "date": "2026-11-03T07:31:14.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
   }
  ]
 }
