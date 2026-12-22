@@ -1,20 +1,62 @@
 {
- "updated": "2026-12-21T15:17:11.410Z",
+ "updated": "2026-12-22T00:34:36.254Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
+  "OWASP GenAI Security Project": 10,
+  "Simon Willison": 6,
+  "NIST News": 6,
   "Schneier on Security": 4,
   "CISA News": 0,
-  "NIST News": 6,
-  "BleepingComputer": 2,
-  "Simon Willison": 5,
+  "BleepingComputer": 3,
   "Microsoft Security Blog": 4,
   "The Hacker News": 14,
   "Google Security Blog": 7,
   "Dark Reading": 17
  },
  "items": [
+  {
+   "title": "Quoting Artificial Analysis",
+   "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "date": "2026-12-21T23:59:32.000Z",
+   "source": "Simon Willison",
+   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previo"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "date": "2026-12-21T23:47:39.000Z",
+   "source": "Simon Willison",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free "
+  },
+  {
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "date": "2026-12-21T21:02:55.000Z",
+   "source": "BleepingComputer",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
+  },
+  {
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "date": "2026-12-21T19:02:59.000Z",
+   "source": "BleepingComputer",
+   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]"
+  },
+  {
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "date": "2026-12-21T16:48:41.000Z",
+   "source": "Microsoft Security Blog",
+   "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared"
+  },
+  {
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "date": "2026-12-21T15:10:41.000Z",
+   "source": "The Hacker News",
+   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An offici"
+  },
   {
    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
@@ -91,13 +133,6 @@
    "date": "2026-12-18T21:36:22.000Z",
    "source": "Dark Reading",
    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
-  },
-  {
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "date": "2026-12-18T15:00:10.000Z",
-   "source": "BleepingComputer",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behav"
   },
   {
    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -233,13 +268,6 @@
    "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCol"
   },
   {
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "date": "2026-12-15T14:27:17.000Z",
-   "source": "The Hacker News",
-   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive"
-  },
-  {
    "title": "AI Recovers Typing from Audio",
    "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
    "date": "2026-12-15T12:03:49.000Z",
@@ -280,13 +308,6 @@
    "date": "2026-12-14T12:04:40.000Z",
    "source": "Schneier on Security",
    "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated i"
-  },
-  {
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "date": "2026-12-13T22:16:51.000Z",
-   "source": "Simon Willison",
-   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achie"
   },
   {
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -343,13 +364,6 @@
    "date": "2026-12-08T21:38:32.000Z",
    "source": "Dark Reading",
    "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks."
-  },
-  {
-   "title": "ClickFix campaign targets crypto users with AI coding agent",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "date": "2026-12-08T19:31:32.000Z",
-   "source": "Microsoft Security Blog",
-   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Mic"
   }
  ]
 }
