@@ -1,20 +1,41 @@
 {
- "updated": "2026-12-22T13:59:06.957Z",
+ "updated": "2026-12-22T23:05:32.448Z",
  "status": {
   "OWASP GenAI Security Project": 10,
+  "EU AI Act Newsletter": 20,
   "Embrace The Red": 231,
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "Schneier on Security": 4,
   "Simon Willison": 6,
   "NIST News": 6,
+  "Schneier on Security": 4,
   "CISA News": 0,
-  "BleepingComputer": 4,
-  "The Hacker News": 17,
+  "BleepingComputer": 5,
+  "The Hacker News": 18,
   "Microsoft Security Blog": 5,
-  "Google Security Blog": 7,
-  "Dark Reading": 18
+  "Dark Reading": 18,
+  "Google Security Blog": 7
  },
  "items": [
+  {
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "date": "2026-12-22T18:50:58.000Z",
+   "source": "BleepingComputer",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+  },
+  {
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "date": "2026-12-22T16:32:08.000Z",
+   "source": "BleepingComputer",
+   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
+  },
+  {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "date": "2026-12-22T14:53:38.000Z",
+   "source": "The Hacker News",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the "
+  },
   {
    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
    "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
@@ -65,11 +86,11 @@
    "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free "
   },
   {
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "date": "2026-12-21T23:18:38.000Z",
    "source": "Dark Reading",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced."
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace."
   },
   {
    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
@@ -154,13 +175,6 @@
    "date": "2026-12-19T21:53:24.000Z",
    "source": "Simon Willison",
    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants"
-  },
-  {
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "date": "2026-12-19T15:26:32.000Z",
-   "source": "BleepingComputer",
-   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [.."
   },
   {
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -406,6 +420,41 @@
    "date": "2026-12-08T21:38:32.000Z",
    "source": "Dark Reading",
    "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks."
+  },
+  {
+   "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
+   "date": "2026-12-08T07:53:10.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Act’s ban on AI systems that generate non-consensual intimate material and child sexual abuse material now applies."
+  },
+  {
+   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
+   "date": "2026-11-24T07:44:37.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
+  },
+  {
+   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
+   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
+   "date": "2026-11-17T07:47:40.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
+   "date": "2026-11-10T07:58:06.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
+  },
+  {
+   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
+   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
+   "date": "2026-11-03T07:31:14.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
   }
  ]
 }
