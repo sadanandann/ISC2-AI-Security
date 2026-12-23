@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-23T13:47:15.653Z",
+ "updated": "2026-12-23T22:55:24.171Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "Embrace The Red": 231,
-  "CISA News": 0,
+  "OWASP GenAI Security Project": 10,
+  "Simon Willison": 8,
   "NIST News": 6,
   "Schneier on Security": 5,
-  "Simon Willison": 8,
-  "BleepingComputer": 6,
+  "CISA News": 0,
+  "BleepingComputer": 4,
   "Microsoft Security Blog": 5,
   "The Hacker News": 15,
   "Google Security Blog": 7,
-  "Dark Reading": 18
+  "Dark Reading": 19
  },
  "items": [
+  {
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "date": "2026-12-23T20:00:16.000Z",
+   "source": "Dark Reading",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
+  },
+  {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "date": "2026-12-23T19:36:16.000Z",
+   "source": "The Hacker News",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vul"
+  },
+  {
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "date": "2026-12-23T15:29:06.000Z",
+   "source": "The Hacker News",
+   "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that gr"
+  },
+  {
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "date": "2026-12-23T15:00:10.000Z",
+   "source": "BleepingComputer",
+   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+  },
   {
    "title": "Anthropic’s Offer to Fund Biology Research",
    "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
@@ -49,6 +77,13 @@
    "date": "2026-12-22T23:53:09.000Z",
    "source": "Simon Willison",
    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
+  },
+  {
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "date": "2026-12-22T21:30:16.000Z",
+   "source": "Dark Reading",
+   "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
   },
   {
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -86,13 +121,6 @@
    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically"
   },
   {
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "date": "2026-12-22T11:11:31.000Z",
-   "source": "BleepingComputer",
-   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
-  },
-  {
    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
    "date": "2026-12-22T02:28:11.000Z",
@@ -126,20 +154,6 @@
    "date": "2026-12-21T23:18:38.000Z",
    "source": "Dark Reading",
    "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace."
-  },
-  {
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "date": "2026-12-21T21:02:55.000Z",
-   "source": "BleepingComputer",
-   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
-  },
-  {
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "date": "2026-12-21T19:02:59.000Z",
-   "source": "BleepingComputer",
-   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]"
   },
   {
    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
@@ -275,20 +289,6 @@
    "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What"
   },
   {
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "date": "2026-12-17T14:49:19.000Z",
-   "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repos"
-  },
-  {
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "date": "2026-12-17T14:24:20.000Z",
-   "source": "The Hacker News",
-   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also can"
-  },
-  {
    "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
    "link": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
    "date": "2026-12-17T12:00:00.000Z",
@@ -420,13 +420,6 @@
    "date": "2026-12-09T12:00:00.000Z",
    "source": "NIST News",
    "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0."
-  },
-  {
-   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-   "date": "2026-12-08T21:38:32.000Z",
-   "source": "Dark Reading",
-   "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks."
   }
  ]
 }
