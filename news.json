@@ -1,20 +1,41 @@
 {
- "updated": "2026-12-23T05:59:21.739Z",
+ "updated": "2026-12-23T13:47:15.653Z",
  "status": {
   "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "Embrace The Red": 231,
   "CISA News": 0,
-  "Schneier on Security": 4,
-  "Simon Willison": 7,
-  "Microsoft Security Blog": 5,
-  "BleepingComputer": 5,
   "NIST News": 6,
-  "The Hacker News": 18,
+  "Schneier on Security": 5,
+  "Simon Willison": 8,
+  "BleepingComputer": 6,
+  "Microsoft Security Blog": 5,
+  "The Hacker News": 15,
   "Google Security Blog": 7,
   "Dark Reading": 18
  },
  "items": [
+  {
+   "title": "Anthropic’s Offer to Fund Biology Research",
+   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+   "date": "2026-12-23T12:01:00.000Z",
+   "source": "Schneier on Security",
+   "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of rese"
+  },
+  {
+   "title": "Quoting Boris Cherny",
+   "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "date": "2026-12-23T10:29:47.000Z",
+   "source": "Simon Willison",
+   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code"
+  },
+  {
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "date": "2026-12-23T09:34:17.000Z",
+   "source": "BleepingComputer",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]"
+  },
   {
    "title": "datasette-export-database 0.3a3",
    "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -48,7 +69,7 @@
    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
    "date": "2026-12-22T14:53:38.000Z",
    "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the "
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version "
   },
   {
    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -268,32 +289,11 @@
    "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also can"
   },
   {
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "date": "2026-12-17T12:40:00.000Z",
-   "source": "The Hacker News",
-   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbs"
-  },
-  {
    "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
    "link": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
    "date": "2026-12-17T12:00:00.000Z",
    "source": "NIST News",
    "summary": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio."
-  },
-  {
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "date": "2026-12-17T11:30:39.000Z",
-   "source": "The Hacker News",
-   "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of t"
-  },
-  {
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "date": "2026-12-17T08:01:26.000Z",
-   "source": "The Hacker News",
-   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text comm"
   },
   {
    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
