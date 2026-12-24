@@ -1,20 +1,41 @@
 {
- "updated": "2026-12-24T06:01:57.992Z",
+ "updated": "2026-12-24T13:51:28.184Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
+  "OWASP GenAI Security Project": 10,
   "Simon Willison": 8,
-  "Schneier on Security": 5,
+  "Schneier on Security": 6,
   "NIST News": 6,
   "Microsoft Security Blog": 5,
+  "Embrace The Red": 231,
   "CISA News": 0,
   "BleepingComputer": 4,
   "The Hacker News": 15,
-  "Google Security Blog": 7,
-  "Dark Reading": 19
+  "Dark Reading": 19,
+  "Google Security Blog": 7
  },
  "items": [
+  {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "date": "2026-12-24T13:02:50.000Z",
+   "source": "BleepingComputer",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+  },
+  {
+   "title": "Anthropic’s 222 Cryptography Research Results",
+   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+   "date": "2026-12-24T12:07:46.000Z",
+   "source": "Schneier on Security",
+   "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and com"
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "date": "2026-12-24T09:24:19.000Z",
+   "source": "The Hacker News",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repo"
+  },
   {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
@@ -98,13 +119,6 @@
    "date": "2026-12-22T18:50:58.000Z",
    "source": "BleepingComputer",
    "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
-  },
-  {
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "date": "2026-12-22T16:32:08.000Z",
-   "source": "BleepingComputer",
-   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
   },
   {
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -287,13 +301,6 @@
    "date": "2026-12-17T21:30:07.000Z",
    "source": "Dark Reading",
    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety."
-  },
-  {
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "date": "2026-12-17T18:55:47.000Z",
-   "source": "The Hacker News",
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What"
   },
   {
    "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
