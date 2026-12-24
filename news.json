@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-24T13:51:28.184Z",
+ "updated": "2026-12-24T22:53:55.711Z",
  "status": {
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "OWASP GenAI Security Project": 10,
-  "Simon Willison": 8,
-  "Schneier on Security": 6,
-  "NIST News": 6,
-  "Microsoft Security Blog": 5,
   "Embrace The Red": 231,
   "CISA News": 0,
+  "OWASP GenAI Security Project": 10,
+  "Simon Willison": 8,
+  "NIST News": 6,
+  "Microsoft Security Blog": 5,
+  "Schneier on Security": 6,
   "BleepingComputer": 4,
-  "The Hacker News": 15,
-  "Dark Reading": 19,
-  "Google Security Blog": 7
+  "The Hacker News": 16,
+  "Google Security Blog": 7,
+  "Dark Reading": 20
  },
  "items": [
+  {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "date": "2026-12-24T20:35:45.000Z",
+   "source": "BleepingComputer",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
+  },
+  {
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "date": "2026-12-24T16:02:30.000Z",
+   "source": "The Hacker News",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said "
+  },
+  {
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "date": "2026-12-24T14:06:20.000Z",
+   "source": "The Hacker News",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a"
+  },
+  {
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "date": "2026-12-24T14:00:33.000Z",
+   "source": "Dark Reading",
+   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
+  },
   {
    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -37,6 +65,13 @@
    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repo"
   },
   {
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "date": "2026-12-23T22:51:14.000Z",
+   "source": "Dark Reading",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
+  },
+  {
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
    "date": "2026-12-23T22:22:29.000Z",
@@ -56,6 +91,13 @@
    "date": "2026-12-23T19:36:16.000Z",
    "source": "The Hacker News",
    "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vul"
+  },
+  {
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "date": "2026-12-23T18:49:38.000Z",
+   "source": "Dark Reading",
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations."
   },
   {
    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -112,13 +154,6 @@
    "date": "2026-12-22T21:30:16.000Z",
    "source": "Dark Reading",
    "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
-  },
-  {
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "date": "2026-12-22T18:50:58.000Z",
-   "source": "BleepingComputer",
-   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
   },
   {
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -289,13 +324,6 @@
    "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm"
   },
   {
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "date": "2026-12-18T05:21:43.000Z",
-   "source": "The Hacker News",
-   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw "
-  },
-  {
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
    "date": "2026-12-17T21:30:07.000Z",
@@ -406,20 +434,6 @@
    "date": "2026-12-09T21:14:07.000Z",
    "source": "Dark Reading",
    "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component."
-  },
-  {
-   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-   "date": "2026-12-09T16:58:35.000Z",
-   "source": "Dark Reading",
-   "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents."
-  },
-  {
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-   "date": "2026-12-09T15:41:45.000Z",
-   "source": "Dark Reading",
-   "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking."
   },
   {
    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
