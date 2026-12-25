@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-24T22:53:55.711Z",
+ "updated": "2026-12-25T05:58:45.470Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
   "Embrace The Red": 231,
   "CISA News": 0,
   "OWASP GenAI Security Project": 10,
   "Simon Willison": 8,
+  "BleepingComputer": 4,
+  "Schneier on Security": 6,
+  "EU AI Act Newsletter": 20,
   "NIST News": 6,
   "Microsoft Security Blog": 5,
-  "Schneier on Security": 6,
-  "BleepingComputer": 4,
+  "Dark Reading": 20,
   "The Hacker News": 16,
-  "Google Security Blog": 7,
-  "Dark Reading": 20
+  "Google Security Blog": 7
  },
  "items": [
   {
@@ -441,6 +441,41 @@
    "date": "2026-12-09T12:00:00.000Z",
    "source": "NIST News",
    "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0."
+  },
+  {
+   "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
+   "date": "2026-12-08T07:53:10.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Act’s ban on AI systems that generate non-consensual intimate material and child sexual abuse material now applies."
+  },
+  {
+   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
+   "date": "2026-11-24T07:44:37.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
+  },
+  {
+   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
+   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
+   "date": "2026-11-17T07:47:40.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
+  },
+  {
+   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
+   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
+   "date": "2026-11-10T07:58:06.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
+  },
+  {
+   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
+   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
+   "date": "2026-11-03T07:31:14.000Z",
+   "source": "EU AI Act Newsletter",
+   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
   }
  ]
 }
