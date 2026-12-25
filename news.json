@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T13:44:45.239Z",
+ "updated": "2026-12-25T22:53:34.480Z",
  "status": {
   "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "Simon Willison": 9,
-  "NIST News": 6,
   "CISA News": 0,
-  "Schneier on Security": 6,
+  "Simon Willison": 9,
+  "Schneier on Security": 5,
+  "NIST News": 6,
   "Microsoft Security Blog": 5,
   "BleepingComputer": 4,
   "The Hacker News": 14,
@@ -15,6 +15,13 @@
   "Dark Reading": 20
  },
  "items": [
+  {
+   "title": "Pelican brass band Christmas carols",
+   "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "date": "2026-12-25T15:45:33.000Z",
+   "source": "Simon Willison",
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
+  },
   {
    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
    "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
@@ -338,13 +345,6 @@
    "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
   },
   {
-   "title": "xkcd 3338: Internet Friends",
-   "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-   "date": "2026-12-16T22:17:40.000Z",
-   "source": "Simon Willison",
-   "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
-  },
-  {
    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
    "date": "2026-12-16T14:46:24.000Z",
@@ -399,13 +399,6 @@
    "date": "2026-12-14T15:33:19.000Z",
    "source": "Dark Reading",
    "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far."
-  },
-  {
-   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-   "date": "2026-12-14T12:04:40.000Z",
-   "source": "Schneier on Security",
-   "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated i"
   },
   {
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
