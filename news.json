@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-25T05:58:45.470Z",
+ "updated": "2026-12-25T13:44:45.239Z",
  "status": {
-  "Embrace The Red": 231,
-  "CISA News": 0,
   "OWASP GenAI Security Project": 10,
-  "Simon Willison": 8,
-  "BleepingComputer": 4,
-  "Schneier on Security": 6,
-  "EU AI Act Newsletter": 20,
+  "Embrace The Red": 231,
+  "EU AI Act Newsletter": "failed: HTTP 403",
+  "Simon Willison": 9,
   "NIST News": 6,
+  "CISA News": 0,
+  "Schneier on Security": 6,
   "Microsoft Security Blog": 5,
-  "Dark Reading": 20,
-  "The Hacker News": 16,
-  "Google Security Blog": 7
+  "BleepingComputer": 4,
+  "The Hacker News": 14,
+  "Google Security Blog": 7,
+  "Dark Reading": 20
  },
  "items": [
+  {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "date": "2026-12-25T11:31:54.000Z",
+   "source": "Simon Willison",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat"
+  },
   {
    "title": "Singapore healthcare data breach impacts 1.1 million people",
    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -296,25 +303,11 @@
    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
   },
   {
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "date": "2026-12-18T12:02:23.000Z",
-   "source": "The Hacker News",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open"
-  },
-  {
    "title": "AI Used to Recover Shredded Documents",
    "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
    "date": "2026-12-18T12:01:55.000Z",
    "source": "Schneier on Security",
    "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior con"
-  },
-  {
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "date": "2026-12-18T11:25:19.000Z",
-   "source": "The Hacker News",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into pr"
   },
   {
    "title": "llm-openai-via-codex 0.1a1",
@@ -441,41 +434,6 @@
    "date": "2026-12-09T12:00:00.000Z",
    "source": "NIST News",
    "summary": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0."
-  },
-  {
-   "title": "The EU AI Act Newsletter #116: Nudification Ban Takes Effect",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
-   "date": "2026-12-08T07:53:10.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The AI Act’s ban on AI systems that generate non-consensual intimate material and child sexual abuse material now applies."
-  },
-  {
-   "title": "The EU AI Act Newsletter #115: Global Rules After the Midterms",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
-   "date": "2026-11-24T07:44:37.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The Commission questions OpenAI and Anthropic on safety incidents, civil society urges EU leaders to back full enforcement, and Brussels eyes a global AI deal after the US midterms."
-  },
-  {
-   "title": "Why Has California Led the Way on AI Regulation? (with Irene Liu)",
-   "link": "https://artificialintelligenceact.substack.com/p/why-has-california-led-the-way-on",
-   "date": "2026-11-17T07:47:40.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
-  },
-  {
-   "title": "The EU AI Act Newsletter #114: Who Evaluates the Evaluators?",
-   "link": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-114-who",
-   "date": "2026-11-10T07:58:06.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "The AI Office proposes requirements for independent external evaluators of GPAI models with systemic risk, and analysts examine the EU's testing capacity and gaps in incident reporting."
-  },
-  {
-   "title": "How Journalists Uncover What's Really Happening with the AI Act (with Maximilian Henning)",
-   "link": "https://artificialintelligenceact.substack.com/p/how-journalists-uncover-whats-really",
-   "date": "2026-11-03T07:31:14.000Z",
-   "source": "EU AI Act Newsletter",
-   "summary": "Welcome to The EU AI Act Conversations, a podcast with Risto Uuk exploring the implementation, enforcement and impact of Europe’s AI law."
   }
  ]
 }
