@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-25T22:53:34.480Z",
+ "updated": "2026-12-26T05:51:40.325Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 231,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "CISA News": 0,
-  "Simon Willison": 9,
-  "Schneier on Security": 5,
+  "Embrace The Red": 231,
   "NIST News": 6,
+  "OWASP GenAI Security Project": 10,
+  "Schneier on Security": 5,
+  "Simon Willison": 10,
   "Microsoft Security Blog": 5,
   "BleepingComputer": 4,
-  "The Hacker News": 14,
+  "The Hacker News": 13,
   "Google Security Blog": 7,
   "Dark Reading": 20
  },
  "items": [
+  {
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "date": "2026-12-26T05:10:47.000Z",
+   "source": "Simon Willison",
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the m"
+  },
   {
    "title": "Pelican brass band Christmas carols",
    "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
@@ -294,13 +301,6 @@
    "date": "2026-12-19T21:53:24.000Z",
    "source": "Simon Willison",
    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants"
-  },
-  {
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "date": "2026-12-19T06:57:04.000Z",
-   "source": "The Hacker News",
-   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including "
   },
   {
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
