@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-26T05:51:40.325Z",
+ "updated": "2026-12-26T13:00:21.274Z",
  "status": {
-  "EU AI Act Newsletter": "failed: HTTP 403",
-  "CISA News": 0,
-  "Embrace The Red": 231,
-  "NIST News": 6,
   "OWASP GenAI Security Project": 10,
-  "Schneier on Security": 5,
+  "Embrace The Red": 231,
+  "EU AI Act Newsletter": "failed: HTTP 403",
   "Simon Willison": 10,
-  "Microsoft Security Blog": 5,
+  "CISA News": 0,
+  "Schneier on Security": 5,
+  "NIST News": 6,
   "BleepingComputer": 4,
+  "Microsoft Security Blog": 5,
   "The Hacker News": 13,
-  "Google Security Blog": 7,
-  "Dark Reading": 20
+  "Dark Reading": 20,
+  "Google Security Blog": 7
  },
  "items": [
   {
