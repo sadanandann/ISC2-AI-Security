@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-27T05:43:32.052Z",
+ "updated": "2026-12-27T13:14:47.463Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "CISA News": 0,
   "Embrace The Red": 231,
-  "Simon Willison": 10,
+  "OWASP GenAI Security Project": 10,
   "Schneier on Security": 5,
-  "NIST News": 6,
+  "Simon Willison": 11,
   "Microsoft Security Blog": 5,
+  "CISA News": 0,
+  "NIST News": 6,
   "BleepingComputer": 4,
   "The Hacker News": 13,
-  "Dark Reading": 20,
-  "Google Security Blog": 7
+  "Google Security Blog": 7,
+  "Dark Reading": 20
  },
  "items": [
+  {
+   "title": "Endings and Beginnings",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "date": "2026-12-27T11:54:04.000Z",
+   "source": "Simon Willison",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices a"
+  },
   {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
