@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-28T22:27:01.809Z",
+ "updated": "2026-12-29T07:04:47.106Z",
  "status": {
-  "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
+  "OWASP GenAI Security Project": 10,
   "Embrace The Red": 231,
   "Simon Willison": 11,
-  "CISA News": 0,
   "Schneier on Security": 5,
-  "NIST News": 6,
   "Microsoft Security Blog": 5,
   "BleepingComputer": 4,
-  "The Hacker News": 13,
+  "NIST News": 6,
+  "CISA News": 0,
+  "The Hacker News": 10,
   "Google Security Blog": 7,
   "Dark Reading": 20
  },
  "items": [
+  {
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "date": "2026-12-29T03:18:00.000Z",
+   "source": "The Hacker News",
+   "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defender"
+  },
   {
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
@@ -217,34 +224,6 @@
    "date": "2026-12-22T21:30:16.000Z",
    "source": "Dark Reading",
    "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
-  },
-  {
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "date": "2026-12-22T14:53:38.000Z",
-   "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version "
-  },
-  {
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "date": "2026-12-22T12:01:04.000Z",
-   "source": "The Hacker News",
-   "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major imp"
-  },
-  {
-   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "date": "2026-12-22T12:00:00.000Z",
-   "source": "The Hacker News",
-   "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically"
-  },
-  {
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "date": "2026-12-22T02:28:11.000Z",
-   "source": "The Hacker News",
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the "
   },
   {
    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
