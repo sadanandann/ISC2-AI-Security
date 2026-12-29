@@ -1,20 +1,90 @@
 {
- "updated": "2026-12-29T07:04:47.106Z",
+ "updated": "2026-12-29T19:56:57.193Z",
  "status": {
+  "Embrace The Red": 232,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 231,
+  "CISA News": 0,
   "Simon Willison": 11,
   "Schneier on Security": 5,
-  "Microsoft Security Blog": 5,
-  "BleepingComputer": 4,
   "NIST News": 6,
-  "CISA News": 0,
-  "The Hacker News": 10,
-  "Google Security Blog": 7,
-  "Dark Reading": 20
+  "BleepingComputer": 5,
+  "Microsoft Security Blog": 5,
+  "The Hacker News": 14,
+  "Dark Reading": 21,
+  "Google Security Blog": 7
  },
  "items": [
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "date": "2026-12-29T19:17:32.000Z",
+   "source": "BleepingComputer",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+  },
+  {
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "date": "2026-12-29T16:11:48.000Z",
+   "source": "The Hacker News",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone c"
+  },
+  {
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "date": "2026-12-29T16:11:45.000Z",
+   "source": "The Hacker News",
+   "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued "
+  },
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "date": "2026-12-29T15:00:16.000Z",
+   "source": "BleepingComputer",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
+  },
+  {
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "date": "2026-12-29T14:43:10.000Z",
+   "source": "BleepingComputer",
+   "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]"
+  },
+  {
+   "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "date": "2026-12-29T14:30:00.000Z",
+   "source": "Dark Reading",
+   "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize."
+  },
+  {
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "date": "2026-12-29T12:15:11.000Z",
+   "source": "The Hacker News",
+   "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning e"
+  },
+  {
+   "title": "On the AI Cryptography “Crisis”",
+   "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "date": "2026-12-29T12:04:28.000Z",
+   "source": "Schneier on Security",
+   "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this"
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "date": "2026-12-29T07:50:25.000Z",
+   "source": "The Hacker News",
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical fun"
+  },
+  {
+   "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+   "link": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+   "date": "2026-12-29T06:17:26.000Z",
+   "source": "Embrace The Red",
+   "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a we"
+  },
   {
    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
    "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
@@ -23,7 +93,7 @@
    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defender"
   },
   {
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "date": "2026-12-28T17:00:39.000Z",
    "source": "The Hacker News",
@@ -34,7 +104,7 @@
    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
    "date": "2026-12-28T16:27:40.000Z",
    "source": "The Hacker News",
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed "
+   "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and "
   },
   {
    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
@@ -79,13 +149,6 @@
    "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices a"
   },
   {
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "date": "2026-12-26T16:49:38.000Z",
-   "source": "BleepingComputer",
-   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]"
-  },
-  {
    "title": "Quoting Sholto Douglas, Anthropic",
    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
    "date": "2026-12-26T05:10:47.000Z",
@@ -105,13 +168,6 @@
    "date": "2026-12-25T11:31:54.000Z",
    "source": "Simon Willison",
    "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is dat"
-  },
-  {
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "date": "2026-12-24T20:35:45.000Z",
-   "source": "BleepingComputer",
-   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
   },
   {
    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -364,13 +420,6 @@
    "date": "2026-12-15T19:15:00.000Z",
    "source": "Microsoft Security Blog",
    "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCol"
-  },
-  {
-   "title": "AI Recovers Typing from Audio",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-   "date": "2026-12-15T12:03:49.000Z",
-   "source": "Schneier on Security",
-   "summary": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone."
   },
   {
    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
