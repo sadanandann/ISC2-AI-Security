@@ -1,20 +1,34 @@
 {
- "updated": "2026-12-30T23:27:50.225Z",
+ "updated": "2026-12-31T06:19:34.811Z",
  "status": {
-  "Embrace The Red": 232,
-  "OWASP GenAI Security Project": 10,
   "EU AI Act Newsletter": "failed: HTTP 403",
-  "CISA News": 0,
-  "NIST News": 6,
+  "OWASP GenAI Security Project": 10,
+  "Embrace The Red": 232,
   "Simon Willison": 12,
+  "NIST News": 6,
   "Schneier on Security": 5,
-  "The Hacker News": 13,
-  "BleepingComputer": 4,
   "Microsoft Security Blog": 5,
+  "CISA News": 0,
+  "BleepingComputer": 4,
+  "The Hacker News": 14,
   "Google Security Blog": 7,
   "Dark Reading": 21
  },
  "items": [
+  {
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "date": "2026-12-31T02:17:50.000Z",
+   "source": "The Hacker News",
+   "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years "
+  },
+  {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "date": "2026-12-31T01:14:13.000Z",
+   "source": "The Hacker News",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to br"
+  },
   {
    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
    "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -245,13 +259,6 @@
    "date": "2026-12-23T20:00:16.000Z",
    "source": "Dark Reading",
    "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
-  },
-  {
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "date": "2026-12-23T19:36:16.000Z",
-   "source": "The Hacker News",
-   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vul"
   },
   {
    "title": "Healthcare Gets New AI-Focused Playbooks",
