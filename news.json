@@ -1,20 +1,48 @@
 {
- "updated": "2026-12-31T19:49:34.887Z",
+ "updated": "2027-01-01T06:52:56.320Z",
  "status": {
+  "Embrace The Red": 233,
   "EU AI Act Newsletter": "failed: HTTP 403",
+  "OWASP GenAI Security Project": 10,
+  "Simon Willison": 12,
   "NIST News": 6,
   "CISA News": 0,
-  "Simon Willison": 12,
-  "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 232,
   "Schneier on Security": 5,
-  "BleepingComputer": 3,
-  "The Hacker News": 12,
   "Microsoft Security Blog": 5,
+  "BleepingComputer": 4,
+  "The Hacker News": 13,
   "Google Security Blog": 7,
   "Dark Reading": 22
  },
  "items": [
+  {
+   "title": "Becoming an AI Hacker and Breaking the Frontier",
+   "link": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
+   "date": "2027-01-01T02:22:22.000Z",
+   "source": "Embrace The Red",
+   "summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2"
+  },
+  {
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "date": "2027-01-01T02:03:26.000Z",
+   "source": "The Hacker News",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing"
+  },
+  {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "date": "2026-12-31T20:56:54.000Z",
+   "source": "BleepingComputer",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]"
+  },
+  {
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "date": "2026-12-31T20:00:00.000Z",
+   "source": "Microsoft Security Blog",
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog ."
+  },
   {
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -420,13 +448,6 @@
    "date": "2026-12-15T22:06:45.000Z",
    "source": "Dark Reading",
    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
-  },
-  {
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "date": "2026-12-15T19:15:00.000Z",
-   "source": "Microsoft Security Blog",
-   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCol"
   },
   {
    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
