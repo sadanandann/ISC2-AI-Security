@@ -1,20 +1,41 @@
 {
- "updated": "2027-01-01T06:52:56.320Z",
+ "updated": "2027-01-01T19:51:40.982Z",
  "status": {
-  "Embrace The Red": 233,
   "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
+  "Embrace The Red": 233,
   "Simon Willison": 12,
   "NIST News": 6,
-  "CISA News": 0,
   "Schneier on Security": 5,
   "Microsoft Security Blog": 5,
-  "BleepingComputer": 4,
-  "The Hacker News": 13,
+  "CISA News": 0,
+  "BleepingComputer": 3,
+  "The Hacker News": 16,
   "Google Security Blog": 7,
   "Dark Reading": 22
  },
  "items": [
+  {
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "date": "2027-01-01T11:30:00.000Z",
+   "source": "The Hacker News",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetrati"
+  },
+  {
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "date": "2027-01-01T11:20:28.000Z",
+   "source": "The Hacker News",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious"
+  },
+  {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "date": "2027-01-01T10:32:44.000Z",
+   "source": "The Hacker News",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent c"
+  },
   {
    "title": "Becoming an AI Hacker and Breaking the Frontier",
    "link": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
@@ -119,13 +140,6 @@
    "date": "2026-12-30T01:28:11.000Z",
    "source": "Simon Willison",
    "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms"
-  },
-  {
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "date": "2026-12-29T19:17:32.000Z",
-   "source": "BleepingComputer",
-   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
   },
   {
    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
