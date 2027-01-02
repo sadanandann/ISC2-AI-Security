@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T19:51:40.982Z",
+ "updated": "2027-01-02T06:10:32.620Z",
  "status": {
   "EU AI Act Newsletter": "failed: HTTP 403",
   "OWASP GenAI Security Project": 10,
-  "Embrace The Red": 233,
-  "Simon Willison": 12,
+  "Simon Willison": 13,
   "NIST News": 6,
+  "Embrace The Red": 233,
   "Schneier on Security": 5,
   "Microsoft Security Blog": 5,
   "CISA News": 0,
@@ -15,6 +15,13 @@
   "Dark Reading": 22
  },
  "items": [
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "date": "2027-01-01T23:58:18.000Z",
+   "source": "Simon Willison",
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your co"
+  },
   {
    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
